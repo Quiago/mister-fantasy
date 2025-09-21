@@ -1,0 +1,311 @@
+{
+    "status": "ok",
+    "data": {
+        "player": {
+            "id": 65158,
+            "name": "Giovanni Leoni",
+            "position": 2,
+            "points": 0,
+            "avg": 0,
+            "status": null,
+            "id_competition": 3,
+            "injury": [],
+            "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/65158.png?version=20250816131702",
+            "isFavorite": 0,
+            "value": 658000,
+            "previousValue": 726000,
+            "videoFrame": null,
+            "team": {
+                "id": 59,
+                "name": "Liverpool",
+                "logoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/59.png?version=20250919"
+            },
+            "owner": {
+                "id": null,
+                "id_community": null,
+                "name": null,
+                "avatar": {
+                    "color": 0,
+                    "initials": "?",
+                    "pic": "https://cdn-mister.mundodeportivo.com/file/cdn-mister/app-icon.png"
+                }
+            },
+            "transfer": {
+                "date": false,
+                "origin": null,
+                "price": null
+            },
+            "clause": {
+                "floor": 666666.6666666666,
+                "multiplier": 1.5,
+                "default": 0,
+                "shield": 0,
+                "tier": 1,
+                "shield2WeeksSku": "shield_t1_2w",
+                "shield1MonthSku": "shield_t1_1m",
+                "value": 1000000,
+                "percentage": 50
+            },
+            "market": {
+                "id": null,
+                "isPublic": null,
+                "price": 658000,
+                "loanable": null
+            },
+            "bid": {
+                "isActive": 0,
+                "amount": null,
+                "input": null,
+                "barter": [],
+                "type": null,
+                "days": null
+            },
+            "loan": [],
+            "bio": {
+                "age": 18,
+                "country": {
+                    "flag": "🇮🇹",
+                    "country": "Italia"
+                },
+                "height": 196,
+                "weight": null
+            },
+            "clausesRanking": null
+        },
+        "id": 65158,
+        "player_extra": {
+            "matches": 0,
+            "goals": 0,
+            "cards": 0
+        },
+        "points": [],
+        "points_history": [],
+        "values": [
+            {
+                "time": "Un día",
+                "value": 726000,
+                "change": -68000,
+                "sign": -68
+            },
+            {
+                "time": "Una semana",
+                "value": 1113000,
+                "change": -455000,
+                "sign": -455
+            },
+            {
+                "time": "Un mes",
+                "value": 3198000,
+                "change": -2540000,
+                "sign": "-2.540.000"
+            }
+        ],
+        "values_chart": {
+            "points": [
+                {
+                    "value": 3600000,
+                    "date": "16 ago 2025"
+                },
+                {
+                    "value": 3484000,
+                    "date": "17 ago 2025"
+                },
+                {
+                    "value": 3324000,
+                    "date": "18 ago 2025"
+                },
+                {
+                    "value": 3198000,
+                    "date": "19 ago 2025"
+                },
+                {
+                    "value": 3076000,
+                    "date": "20 ago 2025"
+                },
+                {
+                    "value": 2948000,
+                    "date": "21 ago 2025"
+                },
+                {
+                    "value": 2855000,
+                    "date": "22 ago 2025"
+                },
+                {
+                    "value": 2734000,
+                    "date": "23 ago 2025"
+                },
+                {
+                    "value": 2619000,
+                    "date": "24 ago 2025"
+                },
+                {
+                    "value": 2524000,
+                    "date": "25 ago 2025"
+                },
+                {
+                    "value": 2405000,
+                    "date": "26 ago 2025"
+                },
+                {
+                    "value": 2304000,
+                    "date": "27 ago 2025"
+                },
+                {
+                    "value": 2198000,
+                    "date": "28 ago 2025"
+                },
+                {
+                    "value": 2095000,
+                    "date": "29 ago 2025"
+                },
+                {
+                    "value": 1997000,
+                    "date": "30 ago 2025"
+                },
+                {
+                    "value": 1916000,
+                    "date": "31 ago 2025"
+                },
+                {
+                    "value": 1829000,
+                    "date": "1 sept 2025"
+                },
+                {
+                    "value": 1744000,
+                    "date": "2 sept 2025"
+                },
+                {
+                    "value": 1672000,
+                    "date": "3 sept 2025"
+                },
+                {
+                    "value": 1601000,
+                    "date": "4 sept 2025"
+                },
+                {
+                    "value": 1537000,
+                    "date": "5 sept 2025"
+                },
+                {
+                    "value": 1460000,
+                    "date": "6 sept 2025"
+                },
+                {
+                    "value": 1401000,
+                    "date": "7 sept 2025"
+                },
+                {
+                    "value": 1350000,
+                    "date": "8 sept 2025"
+                },
+                {
+                    "value": 1287000,
+                    "date": "9 sept 2025"
+                },
+                {
+                    "value": 1234000,
+                    "date": "10 sept 2025"
+                },
+                {
+                    "value": 1172000,
+                    "date": "11 sept 2025"
+                },
+                {
+                    "value": 1113000,
+                    "date": "12 sept 2025"
+                },
+                {
+                    "value": 1067000,
+                    "date": "13 sept 2025"
+                },
+                {
+                    "value": 1016000,
+                    "date": "14 sept 2025"
+                },
+                {
+                    "value": 968000,
+                    "date": "15 sept 2025"
+                },
+                {
+                    "value": 884000,
+                    "date": "16 sept 2025"
+                },
+                {
+                    "value": 801000,
+                    "date": "17 sept 2025"
+                },
+                {
+                    "value": 726000,
+                    "date": "18 sept 2025"
+                },
+                {
+                    "value": 658000,
+                    "date": "19 sept 2025"
+                }
+            ],
+            "max": {
+                "value": 3600000,
+                "date": "16 ago 2025"
+            },
+            "min": {
+                "value": 658000,
+                "date": "19 sept 2025"
+            }
+        },
+        "next_match": {
+            "65158": {
+                "id": 65158,
+                "id_team": 59,
+                "id_match": 30661,
+                "id_gameweek": 3292,
+                "id_home": 59,
+                "id_away": 56,
+                "date": {
+                    "ts": 1758367800,
+                    "text": "sáb 13:30",
+                    "format": "EEE H:mm",
+                    "splitted": {
+                        "date": "sáb",
+                        "time": "13:30",
+                        "format": "EEE"
+                    }
+                },
+                "status": "fixture",
+                "confirmed": null,
+                "minute": null,
+                "home": "Liverpool",
+                "away": "Everton",
+                "place": "En casa",
+                "homeLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/59.png?version=20250919",
+                "awayLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/56.png?version=20250919"
+            }
+        },
+        "starter": false,
+        "home": {
+            "65158": {
+                "points": 0,
+                "avg": 0
+            }
+        },
+        "away": {
+            "65158": {
+                "points": 0,
+                "avg": 0
+            }
+        },
+        "owners": [],
+        "ads": {
+            "sky_left": "<ins data-ad-type='roba1' data-ad-device='md' data-ad-sizes='[[300,250],[300,300],[300,600]]' data-ad-lazy='false' data-ad-keys='{}' data-name='roba1'></ins>",
+            "sky_right": "<ins data-ad-type='roba2' data-ad-device='md' data-ad-sizes='[[300,250],[300,300],[300,600]]' data-ad-lazy='false' data-ad-keys='{}' data-name='roba2'></ins>",
+            "irr": "<ins data-ad-type='roba' data-ad-device='xs' data-ad-sizes='[[300,250],[300,300],[300,600],[320,100],[320,50]]' data-ad-lazy='false' data-ad-keys='{}' data-name='roba'></ins>",
+            "bottom": "<ins data-ad-type='mega' data-ad-device='xs' data-ad-sizes='[[320,50],[320,100]]' data-ad-lazy='false' data-ad-keys='{}'></ins>",
+            "roba": "<ins data-ad-type='roba1' data-ad-device='xs' data-ad-sizes='[\"fluid\",[300,300],[300,250],[300,600]]' data-ad-keys='{}' data-ad-lazy='false' data-event-scroll-xs='' data-name='roba1'><ins>",
+            "market_1": "<ins data-ad-type='roba1' data-ad-device='xs' data-ad-sizes='[\"fluid\",[300,300],[300,250],[300,600]]' data-ad-keys='{}' data-ad-lazy='false' data-event-scroll-xs='' data-name='roba1'><ins>",
+            "market_2": "<ins data-ad-type='roba2' data-ad-device='xs' data-ad-sizes='[\"fluid\",[300,300],[300,250],[300,600]]' data-ad-keys='{}' data-ad-lazy='false' data-event-scroll-xs='' data-name='roba2'><ins>",
+            "market_3": "<ins data-ad-type='roba3' data-ad-device='xs' data-ad-sizes='[\"fluid\",[300,300],[300,250],[300,600]]' data-ad-keys='{}' data-ad-lazy='false' data-event-scroll-xs='' data-name='roba3'><ins>",
+            "market_4": "<ins data-ad-type='roba4' data-ad-device='xs' data-ad-sizes='[\"fluid\",[300,300],[300,250],[300,600]]' data-ad-keys='{}' data-ad-lazy='false' data-event-scroll-xs='' data-name='roba4'><ins>",
+            "market_5": "<ins data-ad-type='roba5' data-ad-device='xs' data-ad-sizes='[\"fluid\",[300,300],[300,250],[300,600]]' data-ad-keys='{}' data-ad-lazy='false' data-event-scroll-xs='' data-name='roba5'><ins>"
+        },
+        "isAjax": true
+    }
+}

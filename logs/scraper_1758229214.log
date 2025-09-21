@@ -1,0 +1,22 @@
+2025-09-19 01:00:14,668 - __main__ - INFO - ClientSession inicializada.
+2025-09-19 01:00:17,282 - __main__ - INFO - Saved 50 players from offset 300 to players_data_offset_champions/players_300.json
+2025-09-19 01:00:17,282 - __main__ - INFO - Saved 50 players from offset 100 to players_data_offset_champions/players_100.json
+2025-09-19 01:00:17,282 - __main__ - INFO - Saved 50 players from offset 200 to players_data_offset_champions/players_200.json
+2025-09-19 01:00:17,282 - __main__ - INFO - Saved 50 players from offset 250 to players_data_offset_champions/players_250.json
+2025-09-19 01:00:17,282 - __main__ - INFO - Saved 50 players from offset 0 to players_data_offset_champions/players_0.json
+2025-09-19 01:00:17,319 - __main__ - INFO - Saved 50 players from offset 50 to players_data_offset_champions/players_50.json
+2025-09-19 01:00:17,334 - __main__ - INFO - Saved 50 players from offset 350 to players_data_offset_champions/players_350.json
+2025-09-19 01:00:17,359 - __main__ - INFO - Saved 50 players from offset 450 to players_data_offset_champions/players_450.json
+2025-09-19 01:00:17,420 - __main__ - INFO - Saved 50 players from offset 150 to players_data_offset_champions/players_150.json
+2025-09-19 01:00:17,846 - __main__ - INFO - Saved 50 players from offset 400 to players_data_offset_champions/players_400.json
+2025-09-19 01:00:19,743 - __main__ - INFO - Saved 50 players from offset 650 to players_data_offset_champions/players_650.json
+2025-09-19 01:00:19,745 - __main__ - INFO - Saved 13 players from offset 850 to players_data_offset_champions/players_850.json
+2025-09-19 01:00:19,746 - __main__ - INFO - Saved 50 players from offset 800 to players_data_offset_champions/players_800.json
+2025-09-19 01:00:19,790 - __main__ - INFO - Saved 50 players from offset 500 to players_data_offset_champions/players_500.json
+2025-09-19 01:00:19,828 - __main__ - INFO - No more players found at offset 900. Stopping.
+2025-09-19 01:00:19,830 - __main__ - INFO - Saved 50 players from offset 750 to players_data_offset_champions/players_750.json
+2025-09-19 01:00:19,862 - __main__ - INFO - Saved 50 players from offset 700 to players_data_offset_champions/players_700.json
+2025-09-19 01:00:19,864 - __main__ - INFO - No more players found at offset 950. Stopping.
+2025-09-19 01:00:20,077 - __main__ - INFO - Saved 50 players from offset 550 to players_data_offset_champions/players_550.json
+2025-09-19 01:00:20,097 - __main__ - INFO - Saved 50 players from offset 600 to players_data_offset_champions/players_600.json
+2025-09-19 01:00:20,101 - __main__ - INFO - ClientSession cerrada.

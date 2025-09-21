@@ -1,0 +1,216 @@
+2025-09-19 17:06:39,136 - __main__ - ERROR - Error procesando datos para el jugador ID 22783: list index out of range
+Traceback (most recent call last):
+  File "/home/quiala/Datos/Proyectos/mister/transform/clean_players.py", line 43, in _clean_single_player_data
+    points_history = data.get("data", {}).get("points_history", [{}])[0]
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+2025-09-19 17:06:39,138 - __main__ - ERROR - Error procesando datos para el jugador ID 64087: list index out of range
+Traceback (most recent call last):
+  File "/home/quiala/Datos/Proyectos/mister/transform/clean_players.py", line 43, in _clean_single_player_data
+    points_history = data.get("data", {}).get("points_history", [{}])[0]
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+2025-09-19 17:06:39,139 - __main__ - ERROR - Error procesando datos para el jugador ID 64380: list index out of range
+Traceback (most recent call last):
+  File "/home/quiala/Datos/Proyectos/mister/transform/clean_players.py", line 43, in _clean_single_player_data
+    points_history = data.get("data", {}).get("points_history", [{}])[0]
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+2025-09-19 17:06:39,155 - __main__ - ERROR - Error procesando datos para el jugador ID 63404: list index out of range
+Traceback (most recent call last):
+  File "/home/quiala/Datos/Proyectos/mister/transform/clean_players.py", line 43, in _clean_single_player_data
+    points_history = data.get("data", {}).get("points_history", [{}])[0]
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+2025-09-19 17:06:39,155 - __main__ - ERROR - Error procesando datos para el jugador ID 65891: list index out of range
+Traceback (most recent call last):
+  File "/home/quiala/Datos/Proyectos/mister/transform/clean_players.py", line 43, in _clean_single_player_data
+    points_history = data.get("data", {}).get("points_history", [{}])[0]
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+2025-09-19 17:06:39,156 - __main__ - ERROR - Error procesando datos para el jugador ID 64379: list index out of range
+Traceback (most recent call last):
+  File "/home/quiala/Datos/Proyectos/mister/transform/clean_players.py", line 43, in _clean_single_player_data
+    points_history = data.get("data", {}).get("points_history", [{}])[0]
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+2025-09-19 17:06:39,157 - __main__ - ERROR - Error procesando datos para el jugador ID 64193: list index out of range
+Traceback (most recent call last):
+  File "/home/quiala/Datos/Proyectos/mister/transform/clean_players.py", line 43, in _clean_single_player_data
+    points_history = data.get("data", {}).get("points_history", [{}])[0]
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+2025-09-19 17:06:39,158 - __main__ - ERROR - Error procesando datos para el jugador ID 63911: list index out of range
+Traceback (most recent call last):
+  File "/home/quiala/Datos/Proyectos/mister/transform/clean_players.py", line 43, in _clean_single_player_data
+    points_history = data.get("data", {}).get("points_history", [{}])[0]
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+2025-09-19 17:06:39,160 - __main__ - ERROR - Error procesando datos para el jugador ID 64084: list index out of range
+Traceback (most recent call last):
+  File "/home/quiala/Datos/Proyectos/mister/transform/clean_players.py", line 43, in _clean_single_player_data
+    points_history = data.get("data", {}).get("points_history", [{}])[0]
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+2025-09-19 17:06:39,166 - __main__ - ERROR - Error procesando datos para el jugador ID 63689: list index out of range
+Traceback (most recent call last):
+  File "/home/quiala/Datos/Proyectos/mister/transform/clean_players.py", line 43, in _clean_single_player_data
+    points_history = data.get("data", {}).get("points_history", [{}])[0]
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+2025-09-19 17:06:39,169 - __main__ - ERROR - Error procesando datos para el jugador ID 63664: list index out of range
+Traceback (most recent call last):
+  File "/home/quiala/Datos/Proyectos/mister/transform/clean_players.py", line 43, in _clean_single_player_data
+    points_history = data.get("data", {}).get("points_history", [{}])[0]
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+2025-09-19 17:06:39,171 - __main__ - ERROR - Error procesando datos para el jugador ID 22781: list index out of range
+Traceback (most recent call last):
+  File "/home/quiala/Datos/Proyectos/mister/transform/clean_players.py", line 43, in _clean_single_player_data
+    points_history = data.get("data", {}).get("points_history", [{}])[0]
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+2025-09-19 17:06:39,172 - __main__ - ERROR - Error procesando datos para el jugador ID 28759: list index out of range
+Traceback (most recent call last):
+  File "/home/quiala/Datos/Proyectos/mister/transform/clean_players.py", line 43, in _clean_single_player_data
+    points_history = data.get("data", {}).get("points_history", [{}])[0]
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+2025-09-19 17:06:39,173 - __main__ - ERROR - Error procesando datos para el jugador ID 64152: list index out of range
+Traceback (most recent call last):
+  File "/home/quiala/Datos/Proyectos/mister/transform/clean_players.py", line 43, in _clean_single_player_data
+    points_history = data.get("data", {}).get("points_history", [{}])[0]
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+2025-09-19 17:06:39,177 - __main__ - ERROR - Error procesando datos para el jugador ID 63669: list index out of range
+Traceback (most recent call last):
+  File "/home/quiala/Datos/Proyectos/mister/transform/clean_players.py", line 43, in _clean_single_player_data
+    points_history = data.get("data", {}).get("points_history", [{}])[0]
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+2025-09-19 17:06:39,180 - __main__ - ERROR - Error procesando datos para el jugador ID 65712: list index out of range
+Traceback (most recent call last):
+  File "/home/quiala/Datos/Proyectos/mister/transform/clean_players.py", line 43, in _clean_single_player_data
+    points_history = data.get("data", {}).get("points_history", [{}])[0]
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+2025-09-19 17:06:39,183 - __main__ - ERROR - Error procesando datos para el jugador ID 65708: list index out of range
+Traceback (most recent call last):
+  File "/home/quiala/Datos/Proyectos/mister/transform/clean_players.py", line 43, in _clean_single_player_data
+    points_history = data.get("data", {}).get("points_history", [{}])[0]
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+2025-09-19 17:06:39,184 - __main__ - ERROR - Error procesando datos para el jugador ID 63686: list index out of range
+Traceback (most recent call last):
+  File "/home/quiala/Datos/Proyectos/mister/transform/clean_players.py", line 43, in _clean_single_player_data
+    points_history = data.get("data", {}).get("points_history", [{}])[0]
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+2025-09-19 17:06:39,184 - __main__ - ERROR - Error procesando datos para el jugador ID 65158: list index out of range
+Traceback (most recent call last):
+  File "/home/quiala/Datos/Proyectos/mister/transform/clean_players.py", line 43, in _clean_single_player_data
+    points_history = data.get("data", {}).get("points_history", [{}])[0]
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+2025-09-19 17:06:39,191 - __main__ - ERROR - Error procesando datos para el jugador ID 65728: list index out of range
+Traceback (most recent call last):
+  File "/home/quiala/Datos/Proyectos/mister/transform/clean_players.py", line 43, in _clean_single_player_data
+    points_history = data.get("data", {}).get("points_history", [{}])[0]
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+2025-09-19 17:06:39,194 - __main__ - ERROR - Error procesando datos para el jugador ID 63659: list index out of range
+Traceback (most recent call last):
+  File "/home/quiala/Datos/Proyectos/mister/transform/clean_players.py", line 43, in _clean_single_player_data
+    points_history = data.get("data", {}).get("points_history", [{}])[0]
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+2025-09-19 17:06:39,197 - __main__ - ERROR - Error procesando datos para el jugador ID 65707: list index out of range
+Traceback (most recent call last):
+  File "/home/quiala/Datos/Proyectos/mister/transform/clean_players.py", line 43, in _clean_single_player_data
+    points_history = data.get("data", {}).get("points_history", [{}])[0]
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+2025-09-19 17:06:39,204 - __main__ - ERROR - Error procesando datos para el jugador ID 64082: list index out of range
+Traceback (most recent call last):
+  File "/home/quiala/Datos/Proyectos/mister/transform/clean_players.py", line 43, in _clean_single_player_data
+    points_history = data.get("data", {}).get("points_history", [{}])[0]
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+2025-09-19 17:06:39,205 - __main__ - ERROR - Error procesando datos para el jugador ID 64089: list index out of range
+Traceback (most recent call last):
+  File "/home/quiala/Datos/Proyectos/mister/transform/clean_players.py", line 43, in _clean_single_player_data
+    points_history = data.get("data", {}).get("points_history", [{}])[0]
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+2025-09-19 17:06:39,210 - __main__ - ERROR - Error procesando datos para el jugador ID 29352: list index out of range
+Traceback (most recent call last):
+  File "/home/quiala/Datos/Proyectos/mister/transform/clean_players.py", line 43, in _clean_single_player_data
+    points_history = data.get("data", {}).get("points_history", [{}])[0]
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+2025-09-19 17:06:39,210 - __main__ - ERROR - Error procesando datos para el jugador ID 65703: list index out of range
+Traceback (most recent call last):
+  File "/home/quiala/Datos/Proyectos/mister/transform/clean_players.py", line 43, in _clean_single_player_data
+    points_history = data.get("data", {}).get("points_history", [{}])[0]
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+2025-09-19 17:06:39,212 - __main__ - ERROR - Error procesando datos para el jugador ID 64517: list index out of range
+Traceback (most recent call last):
+  File "/home/quiala/Datos/Proyectos/mister/transform/clean_players.py", line 43, in _clean_single_player_data
+    points_history = data.get("data", {}).get("points_history", [{}])[0]
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+2025-09-19 17:06:39,215 - __main__ - ERROR - Error procesando datos para el jugador ID 64080: list index out of range
+Traceback (most recent call last):
+  File "/home/quiala/Datos/Proyectos/mister/transform/clean_players.py", line 43, in _clean_single_player_data
+    points_history = data.get("data", {}).get("points_history", [{}])[0]
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+2025-09-19 17:06:39,223 - __main__ - ERROR - Error procesando datos para el jugador ID 64486: list index out of range
+Traceback (most recent call last):
+  File "/home/quiala/Datos/Proyectos/mister/transform/clean_players.py", line 43, in _clean_single_player_data
+    points_history = data.get("data", {}).get("points_history", [{}])[0]
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+2025-09-19 17:06:39,224 - __main__ - ERROR - Error procesando datos para el jugador ID 28468: list index out of range
+Traceback (most recent call last):
+  File "/home/quiala/Datos/Proyectos/mister/transform/clean_players.py", line 43, in _clean_single_player_data
+    points_history = data.get("data", {}).get("points_history", [{}])[0]
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+2025-09-19 17:06:39,224 - __main__ - ERROR - Error procesando datos para el jugador ID 63617: list index out of range
+Traceback (most recent call last):
+  File "/home/quiala/Datos/Proyectos/mister/transform/clean_players.py", line 43, in _clean_single_player_data
+    points_history = data.get("data", {}).get("points_history", [{}])[0]
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+2025-09-19 17:06:39,227 - __main__ - ERROR - Error procesando datos para el jugador ID 65714: list index out of range
+Traceback (most recent call last):
+  File "/home/quiala/Datos/Proyectos/mister/transform/clean_players.py", line 43, in _clean_single_player_data
+    points_history = data.get("data", {}).get("points_history", [{}])[0]
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+2025-09-19 17:06:39,245 - __main__ - ERROR - Error procesando datos para el jugador ID 63692: list index out of range
+Traceback (most recent call last):
+  File "/home/quiala/Datos/Proyectos/mister/transform/clean_players.py", line 43, in _clean_single_player_data
+    points_history = data.get("data", {}).get("points_history", [{}])[0]
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+2025-09-19 17:06:39,250 - __main__ - ERROR - Error procesando datos para el jugador ID 64090: list index out of range
+Traceback (most recent call last):
+  File "/home/quiala/Datos/Proyectos/mister/transform/clean_players.py", line 43, in _clean_single_player_data
+    points_history = data.get("data", {}).get("points_history", [{}])[0]
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+2025-09-19 17:06:39,252 - __main__ - ERROR - Error procesando datos para el jugador ID 58374: list index out of range
+Traceback (most recent call last):
+  File "/home/quiala/Datos/Proyectos/mister/transform/clean_players.py", line 43, in _clean_single_player_data
+    points_history = data.get("data", {}).get("points_history", [{}])[0]
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+2025-09-19 17:06:39,253 - __main__ - ERROR - Error procesando datos para el jugador ID 65688: list index out of range
+Traceback (most recent call last):
+  File "/home/quiala/Datos/Proyectos/mister/transform/clean_players.py", line 43, in _clean_single_player_data
+    points_history = data.get("data", {}).get("points_history", [{}])[0]
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range

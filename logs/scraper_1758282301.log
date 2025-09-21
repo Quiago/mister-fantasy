@@ -1,0 +1,2 @@
+2025-09-19 15:45:01,736 - __main__ - INFO - ClientSession inicializada.
+2025-09-19 15:45:27,934 - __main__ - ERROR - Network error fetching ID 65414: 401, message='Unauthorized', url='https://mister.mundodeportivo.com/ajax/sw/players'

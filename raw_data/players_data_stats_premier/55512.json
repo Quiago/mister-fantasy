@@ -1,0 +1,450 @@
+{
+    "status": "ok",
+    "data": {
+        "player": {
+            "id": 55512,
+            "name": "Đorđe Petrović",
+            "position": 1,
+            "points": 18,
+            "avg": 4.5,
+            "status": null,
+            "id_competition": 3,
+            "injury": [],
+            "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/55512.png?version=20250717133428",
+            "isFavorite": 0,
+            "value": 9019000,
+            "previousValue": 8967000,
+            "videoFrame": null,
+            "team": {
+                "id": 52,
+                "name": "Bournemouth",
+                "logoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/52.png?version=20250919"
+            },
+            "owner": {
+                "id": null,
+                "id_community": null,
+                "name": null,
+                "avatar": {
+                    "color": 0,
+                    "initials": "?",
+                    "pic": "https://cdn-mister.mundodeportivo.com/file/cdn-mister/app-icon.png"
+                }
+            },
+            "transfer": {
+                "date": false,
+                "origin": null,
+                "price": null
+            },
+            "clause": {
+                "floor": 9019000,
+                "multiplier": 1.5,
+                "default": 0,
+                "shield": 0,
+                "tier": 3,
+                "shield2WeeksSku": "shield_t3_2w",
+                "shield1MonthSku": "shield_t3_1m",
+                "value": 13528500,
+                "percentage": 50
+            },
+            "market": {
+                "id": null,
+                "isPublic": null,
+                "price": 9019000,
+                "loanable": null
+            },
+            "bid": {
+                "isActive": 0,
+                "amount": null,
+                "input": null,
+                "barter": [],
+                "type": null,
+                "days": null
+            },
+            "loan": [],
+            "bio": {
+                "age": 25,
+                "country": {
+                    "flag": "🇷🇸",
+                    "country": "Serbia"
+                },
+                "height": 194,
+                "weight": null
+            },
+            "clausesRanking": 134
+        },
+        "id": 55512,
+        "player_extra": {
+            "matches": 4,
+            "goals": 0,
+            "cards": 1
+        },
+        "points": [],
+        "points_history": [
+            {
+                "season": "25/26",
+                "points": 18,
+                "avg": 4.5,
+                "id_team": 52,
+                "last_gameweek": 4,
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/52.png?version=20250919"
+            },
+            {
+                "season": "23/24",
+                "points": 105,
+                "avg": 4.5652,
+                "id_team": 54,
+                "last_gameweek": 38,
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/54.png?version=20250919"
+            }
+        ],
+        "values": [
+            {
+                "time": "Un día",
+                "value": 8967000,
+                "change": 52000,
+                "sign": 52
+            },
+            {
+                "time": "Una semana",
+                "value": 8654000,
+                "change": 365000,
+                "sign": 365
+            },
+            {
+                "time": "Un mes",
+                "value": 6247000,
+                "change": 2772000,
+                "sign": "+2.772.000"
+            }
+        ],
+        "values_chart": {
+            "points": [
+                {
+                    "value": 4000000,
+                    "date": "17 jul 2025"
+                },
+                {
+                    "value": 4050000,
+                    "date": "18 jul 2025"
+                },
+                {
+                    "value": 4154000,
+                    "date": "19 jul 2025"
+                },
+                {
+                    "value": 4264000,
+                    "date": "20 jul 2025"
+                },
+                {
+                    "value": 4369000,
+                    "date": "21 jul 2025"
+                },
+                {
+                    "value": 4474000,
+                    "date": "22 jul 2025"
+                },
+                {
+                    "value": 4583000,
+                    "date": "23 jul 2025"
+                },
+                {
+                    "value": 4695000,
+                    "date": "24 jul 2025"
+                },
+                {
+                    "value": 4800000,
+                    "date": "25 jul 2025"
+                },
+                {
+                    "value": 4921000,
+                    "date": "26 jul 2025"
+                },
+                {
+                    "value": 5048000,
+                    "date": "27 jul 2025"
+                },
+                {
+                    "value": 5094000,
+                    "date": "28 jul 2025"
+                },
+                {
+                    "value": 5129000,
+                    "date": "29 jul 2025"
+                },
+                {
+                    "value": 5135000,
+                    "date": "30 jul 2025"
+                },
+                {
+                    "value": 5142000,
+                    "date": "31 jul 2025"
+                },
+                {
+                    "value": 5185000,
+                    "date": "1 ago 2025"
+                },
+                {
+                    "value": 5238000,
+                    "date": "2 ago 2025"
+                },
+                {
+                    "value": 5276000,
+                    "date": "3 ago 2025"
+                },
+                {
+                    "value": 5325000,
+                    "date": "4 ago 2025"
+                },
+                {
+                    "value": 5377000,
+                    "date": "5 ago 2025"
+                },
+                {
+                    "value": 5432000,
+                    "date": "6 ago 2025"
+                },
+                {
+                    "value": 5491000,
+                    "date": "7 ago 2025"
+                },
+                {
+                    "value": 5551000,
+                    "date": "8 ago 2025"
+                },
+                {
+                    "value": 5597000,
+                    "date": "9 ago 2025"
+                },
+                {
+                    "value": 5657000,
+                    "date": "10 ago 2025"
+                },
+                {
+                    "value": 5721000,
+                    "date": "11 ago 2025"
+                },
+                {
+                    "value": 5760000,
+                    "date": "12 ago 2025"
+                },
+                {
+                    "value": 5804000,
+                    "date": "13 ago 2025"
+                },
+                {
+                    "value": 5863000,
+                    "date": "14 ago 2025"
+                },
+                {
+                    "value": 5885000,
+                    "date": "15 ago 2025"
+                },
+                {
+                    "value": 5948000,
+                    "date": "16 ago 2025"
+                },
+                {
+                    "value": 6053000,
+                    "date": "17 ago 2025"
+                },
+                {
+                    "value": 6148000,
+                    "date": "18 ago 2025"
+                },
+                {
+                    "value": 6247000,
+                    "date": "19 ago 2025"
+                },
+                {
+                    "value": 6364000,
+                    "date": "20 ago 2025"
+                },
+                {
+                    "value": 6477000,
+                    "date": "21 ago 2025"
+                },
+                {
+                    "value": 6587000,
+                    "date": "22 ago 2025"
+                },
+                {
+                    "value": 6676000,
+                    "date": "23 ago 2025"
+                },
+                {
+                    "value": 6766000,
+                    "date": "24 ago 2025"
+                },
+                {
+                    "value": 6863000,
+                    "date": "25 ago 2025"
+                },
+                {
+                    "value": 6962000,
+                    "date": "26 ago 2025"
+                },
+                {
+                    "value": 7089000,
+                    "date": "27 ago 2025"
+                },
+                {
+                    "value": 7190000,
+                    "date": "28 ago 2025"
+                },
+                {
+                    "value": 7297000,
+                    "date": "29 ago 2025"
+                },
+                {
+                    "value": 7349000,
+                    "date": "30 ago 2025"
+                },
+                {
+                    "value": 7455000,
+                    "date": "31 ago 2025"
+                },
+                {
+                    "value": 7571000,
+                    "date": "1 sept 2025"
+                },
+                {
+                    "value": 7705000,
+                    "date": "2 sept 2025"
+                },
+                {
+                    "value": 7844000,
+                    "date": "3 sept 2025"
+                },
+                {
+                    "value": 7994000,
+                    "date": "4 sept 2025"
+                },
+                {
+                    "value": 8118000,
+                    "date": "5 sept 2025"
+                },
+                {
+                    "value": 8245000,
+                    "date": "6 sept 2025"
+                },
+                {
+                    "value": 8342000,
+                    "date": "7 sept 2025"
+                },
+                {
+                    "value": 8421000,
+                    "date": "8 sept 2025"
+                },
+                {
+                    "value": 8491000,
+                    "date": "9 sept 2025"
+                },
+                {
+                    "value": 8569000,
+                    "date": "10 sept 2025"
+                },
+                {
+                    "value": 8582000,
+                    "date": "11 sept 2025"
+                },
+                {
+                    "value": 8654000,
+                    "date": "12 sept 2025"
+                },
+                {
+                    "value": 8680000,
+                    "date": "13 sept 2025"
+                },
+                {
+                    "value": 8761000,
+                    "date": "14 sept 2025"
+                },
+                {
+                    "value": 8786000,
+                    "date": "15 sept 2025"
+                },
+                {
+                    "value": 8857000,
+                    "date": "16 sept 2025"
+                },
+                {
+                    "value": 8885000,
+                    "date": "17 sept 2025"
+                },
+                {
+                    "value": 8967000,
+                    "date": "18 sept 2025"
+                },
+                {
+                    "value": 9019000,
+                    "date": "19 sept 2025"
+                }
+            ],
+            "max": {
+                "value": 9019000,
+                "date": "19 sept 2025"
+            },
+            "min": {
+                "value": 4000000,
+                "date": "17 jul 2025"
+            }
+        },
+        "next_match": {
+            "55512": {
+                "id": 55512,
+                "id_team": 52,
+                "id_match": 30657,
+                "id_gameweek": 3292,
+                "id_home": 52,
+                "id_away": 177,
+                "date": {
+                    "ts": 1758459600,
+                    "text": "dom 15:00",
+                    "format": "EEE H:mm",
+                    "splitted": {
+                        "date": "dom",
+                        "time": "15:00",
+                        "format": "EEE"
+                    }
+                },
+                "status": "fixture",
+                "confirmed": 0,
+                "minute": null,
+                "home": "Bournemouth",
+                "away": "Newcastle United",
+                "place": "En casa",
+                "homeLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/52.png?version=20250919",
+                "awayLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/177.png?version=20250919"
+            }
+        },
+        "starter": false,
+        "home": {
+            "55512": {
+                "id": 55512,
+                "points": 5,
+                "avg": 2.5
+            }
+        },
+        "away": {
+            "55512": {
+                "id": 55512,
+                "points": 13,
+                "avg": 6.5
+            }
+        },
+        "owners": [],
+        "ads": {
+            "sky_left": "<ins data-ad-type='roba1' data-ad-device='md' data-ad-sizes='[[300,250],[300,300],[300,600]]' data-ad-lazy='false' data-ad-keys='{}' data-name='roba1'></ins>",
+            "sky_right": "<ins data-ad-type='roba2' data-ad-device='md' data-ad-sizes='[[300,250],[300,300],[300,600]]' data-ad-lazy='false' data-ad-keys='{}' data-name='roba2'></ins>",
+            "irr": "<ins data-ad-type='roba' data-ad-device='xs' data-ad-sizes='[[300,250],[300,300],[300,600],[320,100],[320,50]]' data-ad-lazy='false' data-ad-keys='{}' data-name='roba'></ins>",
+            "bottom": "<ins data-ad-type='mega' data-ad-device='xs' data-ad-sizes='[[320,50],[320,100]]' data-ad-lazy='false' data-ad-keys='{}'></ins>",
+            "roba": "<ins data-ad-type='roba1' data-ad-device='xs' data-ad-sizes='[\"fluid\",[300,300],[300,250],[300,600]]' data-ad-keys='{}' data-ad-lazy='false' data-event-scroll-xs='' data-name='roba1'><ins>",
+            "market_1": "<ins data-ad-type='roba1' data-ad-device='xs' data-ad-sizes='[\"fluid\",[300,300],[300,250],[300,600]]' data-ad-keys='{}' data-ad-lazy='false' data-event-scroll-xs='' data-name='roba1'><ins>",
+            "market_2": "<ins data-ad-type='roba2' data-ad-device='xs' data-ad-sizes='[\"fluid\",[300,300],[300,250],[300,600]]' data-ad-keys='{}' data-ad-lazy='false' data-event-scroll-xs='' data-name='roba2'><ins>",
+            "market_3": "<ins data-ad-type='roba3' data-ad-device='xs' data-ad-sizes='[\"fluid\",[300,300],[300,250],[300,600]]' data-ad-keys='{}' data-ad-lazy='false' data-event-scroll-xs='' data-name='roba3'><ins>",
+            "market_4": "<ins data-ad-type='roba4' data-ad-device='xs' data-ad-sizes='[\"fluid\",[300,300],[300,250],[300,600]]' data-ad-keys='{}' data-ad-lazy='false' data-event-scroll-xs='' data-name='roba4'><ins>",
+            "market_5": "<ins data-ad-type='roba5' data-ad-device='xs' data-ad-sizes='[\"fluid\",[300,300],[300,250],[300,600]]' data-ad-keys='{}' data-ad-lazy='false' data-event-scroll-xs='' data-name='roba5'><ins>"
+        },
+        "isAjax": true
+    }
+}

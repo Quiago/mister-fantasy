@@ -1,0 +1,1802 @@
+{
+    "status": "ok",
+    "data": {
+        "id": false,
+        "gameweekIsActive": true,
+        "players": [
+            {
+                "id": 65379,
+                "name": "Adem Zorgane",
+                "position": 3,
+                "id_team": 1410,
+                "points": 2,
+                "avg": 2,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1755982338,
+                "streak": [
+                    2
+                ],
+                "streak_sum": 2,
+                "value": 1214000,
+                "prev_value": 1223000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 1821000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/65379.png?version=20250823225218",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1410.png?version=20250918",
+                "clausesRank": 329,
+                "match_info": {
+                    "is_home": true,
+                    "rival_team_id": 1225,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1225.png?version=20250918"
+                }
+            },
+            {
+                "id": 23265,
+                "name": "Youssoufa Moukoko",
+                "position": 4,
+                "id_team": 127,
+                "points": 2,
+                "avg": 2,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1715281865,
+                "streak": [
+                    2
+                ],
+                "streak_sum": 2,
+                "value": 1167000,
+                "prev_value": 1150000,
+                "id_uc": 14852910,
+                "uc_name": "El yuka",
+                "clause": 1750500,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/23265.png?version=20240509211105",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/127.png?version=20250918",
+                "clausesRank": 99,
+                "match_info": {
+                    "is_home": false,
+                    "rival_team_id": 280,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/280.png?version=20250918"
+                }
+            },
+            {
+                "id": 29050,
+                "name": "Wout Weghorst",
+                "position": 4,
+                "id_team": 343,
+                "points": 2,
+                "avg": 2,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1757266175,
+                "streak": [
+                    2
+                ],
+                "streak_sum": 2,
+                "value": 1137000,
+                "prev_value": 1112000,
+                "id_uc": 14844828,
+                "uc_name": "Carluchin Verde",
+                "clause": 1800000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/29050.png?version=20250907192935",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/343.png?version=20250918",
+                "clausesRank": 64,
+                "match_info": {
+                    "is_home": false,
+                    "rival_team_id": 514,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/514.png?version=20250918"
+                }
+            },
+            {
+                "id": 65382,
+                "name": "Ousseynou Niang",
+                "position": 3,
+                "id_team": 1410,
+                "points": 2,
+                "avg": 2,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1755985123,
+                "streak": [
+                    2
+                ],
+                "streak_sum": 2,
+                "value": 633000,
+                "prev_value": 649000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 1000000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/65382.png?version=20250823233843",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1410.png?version=20250918",
+                "clausesRank": 335,
+                "match_info": {
+                    "is_home": true,
+                    "rival_team_id": 1225,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1225.png?version=20250918"
+                }
+            },
+            {
+                "id": 55297,
+                "name": "Robert Navarro",
+                "position": 3,
+                "id_team": 1409,
+                "points": 2,
+                "avg": 2,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1757262228,
+                "streak": [
+                    2
+                ],
+                "streak_sum": 2,
+                "value": 544000,
+                "prev_value": 544000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 1000000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/55297.png?version=20250907182348",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1409.png?version=20250918",
+                "clausesRank": 384,
+                "match_info": {
+                    "is_home": false,
+                    "rival_team_id": 119,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/119.png?version=20250918"
+                }
+            },
+            {
+                "id": 29151,
+                "name": "Conor Bradley",
+                "position": 2,
+                "id_team": 282,
+                "points": 2,
+                "avg": 2,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1740418474,
+                "streak": [
+                    2
+                ],
+                "streak_sum": 2,
+                "value": 492000,
+                "prev_value": 485000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 1000000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/29151.png?version=20250224183434",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/282.png?version=20250918",
+                "clausesRank": 503,
+                "match_info": {
+                    "is_home": false,
+                    "rival_team_id": 332,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/332.png?version=20250918"
+                }
+            },
+            {
+                "id": 65357,
+                "name": "David Doudera",
+                "position": 3,
+                "id_team": 431,
+                "points": 2,
+                "avg": 2,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1755987686,
+                "streak": [
+                    2
+                ],
+                "streak_sum": 2,
+                "value": 416000,
+                "prev_value": 406000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 1000000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/65357.png?version=20250824002126",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/431.png?version=20250918",
+                "clausesRank": 394,
+                "match_info": {
+                    "is_home": false,
+                    "rival_team_id": 330,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/330.png?version=20250918"
+                }
+            },
+            {
+                "id": 28933,
+                "name": "Ko Itakura",
+                "position": 2,
+                "id_team": 343,
+                "points": 2,
+                "avg": 2,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1757266120,
+                "streak": [
+                    2
+                ],
+                "streak_sum": 2,
+                "value": 405000,
+                "prev_value": 413000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 1000000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/28933.png?version=20250907192840",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/343.png?version=20250918",
+                "clausesRank": 333,
+                "match_info": {
+                    "is_home": false,
+                    "rival_team_id": 514,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/514.png?version=20250918"
+                }
+            },
+            {
+                "id": 65255,
+                "name": "Christian Kofane",
+                "position": 4,
+                "id_team": 115,
+                "points": 2,
+                "avg": 2,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1755540793,
+                "streak": [
+                    2
+                ],
+                "streak_sum": 2,
+                "value": 376000,
+                "prev_value": 470000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 1000000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/65255.png?version=20250818201313",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/115.png?version=20250918",
+                "clausesRank": null,
+                "match_info": {
+                    "is_home": true,
+                    "rival_team_id": 137,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/137.png?version=20250918"
+                }
+            },
+            {
+                "id": 65220,
+                "name": "Unai Gómez",
+                "position": 3,
+                "id_team": 1409,
+                "points": 2,
+                "avg": 2,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1755537816,
+                "streak": [
+                    2
+                ],
+                "streak_sum": 2,
+                "value": 349000,
+                "prev_value": 371000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 1000000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/65220.png?version=20250818192336",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1409.png?version=20250918",
+                "clausesRank": null,
+                "match_info": {
+                    "is_home": false,
+                    "rival_team_id": 119,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/119.png?version=20250918"
+                }
+            },
+            {
+                "id": 65520,
+                "name": "Odin Luras Bjørtuft",
+                "position": 2,
+                "id_team": 1413,
+                "points": 2,
+                "avg": 2,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1756316269,
+                "streak": [
+                    2
+                ],
+                "streak_sum": 2,
+                "value": 347000,
+                "prev_value": 337000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 1000000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/65520.png?version=20250827193749",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1413.png?version=20250918",
+                "clausesRank": 406,
+                "match_info": {
+                    "is_home": true,
+                    "rival_team_id": 142,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/142.png?version=20250918"
+                }
+            },
+            {
+                "id": 48713,
+                "name": "Paul Wanner",
+                "position": 3,
+                "id_team": 137,
+                "points": 2,
+                "avg": 2,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1757265840,
+                "streak": [
+                    2
+                ],
+                "streak_sum": 2,
+                "value": 264000,
+                "prev_value": 300000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 1000000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/48713.png?version=20250907192400",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/137.png?version=20250918",
+                "clausesRank": null,
+                "match_info": {
+                    "is_home": false,
+                    "rival_team_id": 115,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/115.png?version=20250918"
+                }
+            },
+            {
+                "id": 48808,
+                "name": "Marco Brescianini",
+                "position": 3,
+                "id_team": 403,
+                "points": 2,
+                "avg": 2,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1725282064,
+                "streak": [
+                    2
+                ],
+                "streak_sum": 2,
+                "value": 210000,
+                "prev_value": 162000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 1000000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/48808.png?version=20240902150104",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/403.png?version=20250918",
+                "clausesRank": null,
+                "match_info": {
+                    "is_home": true,
+                    "rival_team_id": 122,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/122.png?version=20250918"
+                }
+            },
+            {
+                "id": 65793,
+                "name": "Landry Dimata",
+                "position": 4,
+                "id_team": 1412,
+                "points": 2,
+                "avg": 2,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1756844380,
+                "streak": [
+                    2
+                ],
+                "streak_sum": 2,
+                "value": 202000,
+                "prev_value": 170000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 1000000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/65793.png?version=20250902221940",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1412.png?version=20250918",
+                "clausesRank": null,
+                "match_info": {
+                    "is_home": true,
+                    "rival_team_id": 116,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/116.png?version=20250918"
+                }
+            },
+            {
+                "id": 28847,
+                "name": "Anass Salah-Eddine",
+                "position": 2,
+                "id_team": 137,
+                "points": 2,
+                "avg": 2,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1757265793,
+                "streak": [
+                    2
+                ],
+                "streak_sum": 2,
+                "value": 187000,
+                "prev_value": 211000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 1000000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/28847.png?version=20250907192313",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/137.png?version=20250918",
+                "clausesRank": null,
+                "match_info": {
+                    "is_home": false,
+                    "rival_team_id": 115,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/115.png?version=20250918"
+                }
+            },
+            {
+                "id": 65586,
+                "name": "Elvin Cafarquliyev",
+                "position": 2,
+                "id_team": 280,
+                "points": 2,
+                "avg": 2,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1756324016,
+                "streak": [
+                    2
+                ],
+                "streak_sum": 2,
+                "value": 175000,
+                "prev_value": 180000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 1000000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/65586.png?version=20250827214656",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/280.png?version=20250918",
+                "clausesRank": 606,
+                "match_info": {
+                    "is_home": true,
+                    "rival_team_id": 127,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/127.png?version=20250918"
+                }
+            },
+            {
+                "id": 59843,
+                "name": "Ibrahim Mbaye",
+                "position": 4,
+                "id_team": 135,
+                "points": 2,
+                "avg": 2,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1725282275,
+                "streak": [
+                    2
+                ],
+                "streak_sum": 2,
+                "value": 163000,
+                "prev_value": 172000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 1000000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/59843.png?version=20240902150435",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/135.png?version=20250918",
+                "clausesRank": null,
+                "match_info": {
+                    "is_home": false,
+                    "rival_team_id": 113,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/113.png?version=20250918"
+                }
+            },
+            {
+                "id": 65577,
+                "name": "Emmanuel Addai",
+                "position": 3,
+                "id_team": 280,
+                "points": 2,
+                "avg": 2,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1756324056,
+                "streak": [
+                    2
+                ],
+                "streak_sum": 2,
+                "value": 161000,
+                "prev_value": 171000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 1000000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/65577.png?version=20250827214736",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/280.png?version=20250918",
+                "clausesRank": null,
+                "match_info": {
+                    "is_home": true,
+                    "rival_team_id": 127,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/127.png?version=20250918"
+                }
+            },
+            {
+                "id": 67571,
+                "name": "Alejandro Rego",
+                "position": 3,
+                "id_team": 1409,
+                "points": 2,
+                "avg": 2,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1758059119,
+                "streak": [
+                    2
+                ],
+                "streak_sum": 2,
+                "value": 160000,
+                "prev_value": 160000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 1000000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/67571.png?version=20250916234519",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1409.png?version=20250918",
+                "clausesRank": null,
+                "match_info": {
+                    "is_home": false,
+                    "rival_team_id": 119,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/119.png?version=20250918"
+                }
+            },
+            {
+                "id": 67572,
+                "name": "Nico Serrano",
+                "position": 3,
+                "id_team": 1409,
+                "points": 2,
+                "avg": 2,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1758059060,
+                "streak": [
+                    2
+                ],
+                "streak_sum": 2,
+                "value": 160000,
+                "prev_value": 160000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 1000000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/67572.png?version=20250916234420",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1409.png?version=20250918",
+                "clausesRank": null,
+                "match_info": {
+                    "is_home": false,
+                    "rival_team_id": 119,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/119.png?version=20250918"
+                }
+            },
+            {
+                "id": 13215,
+                "name": "Tomáš Chorý",
+                "position": 4,
+                "id_team": 431,
+                "points": 2,
+                "avg": 2,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1661419150,
+                "streak": [
+                    2
+                ],
+                "streak_sum": 2,
+                "value": 160000,
+                "prev_value": 179000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 1000000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/13215.png?version=20220825111910",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/431.png?version=20250918",
+                "clausesRank": null,
+                "match_info": {
+                    "is_home": false,
+                    "rival_team_id": 330,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/330.png?version=20250918"
+                }
+            },
+            {
+                "id": 65367,
+                "name": "Stepan Chaloupek",
+                "position": 2,
+                "id_team": 431,
+                "points": 2,
+                "avg": 2,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1755988663,
+                "streak": [
+                    2
+                ],
+                "streak_sum": 2,
+                "value": 160000,
+                "prev_value": 182000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 1000000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/65367.png?version=20250824003743",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/431.png?version=20250918",
+                "clausesRank": 564,
+                "match_info": {
+                    "is_home": false,
+                    "rival_team_id": 330,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/330.png?version=20250918"
+                }
+            },
+            {
+                "id": 65237,
+                "name": "Moisés Caicedo",
+                "position": 3,
+                "id_team": 271,
+                "points": 1,
+                "avg": 1,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1755542203,
+                "streak": [
+                    1
+                ],
+                "streak_sum": 1,
+                "value": 17420000,
+                "prev_value": 17476000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 26130000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/65237.png?version=20250818203643",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/271.png?version=20250918",
+                "clausesRank": 313,
+                "match_info": {
+                    "is_home": true,
+                    "rival_team_id": 117,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/117.png?version=20250918"
+                }
+            },
+            {
+                "id": 4555,
+                "name": "Antoine Griezmann",
+                "position": 4,
+                "id_team": 112,
+                "points": 1,
+                "avg": 1,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1757262084,
+                "streak": [
+                    1
+                ],
+                "streak_sum": 1,
+                "value": 15862000,
+                "prev_value": 15946000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 23793000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/4555.png?version=20250907182124",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/112.png?version=20250918",
+                "clausesRank": 465,
+                "match_info": {
+                    "is_home": true,
+                    "rival_team_id": 1125,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1125.png?version=20250918"
+                }
+            },
+            {
+                "id": 48847,
+                "name": "Hugo Ekitike",
+                "position": 4,
+                "id_team": 282,
+                "points": 1,
+                "avg": 1,
+                "status": "other",
+                "id_competition": 6,
+                "ts_pic": 1757359363,
+                "streak": [
+                    1
+                ],
+                "streak_sum": 1,
+                "value": 14877000,
+                "prev_value": 14942000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 22315500,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/48847.png?version=20250908212243",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/282.png?version=20250918",
+                "clausesRank": 314,
+                "match_info": {
+                    "is_home": false,
+                    "rival_team_id": 332,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/332.png?version=20250918"
+                }
+            },
+            {
+                "id": 10295,
+                "name": "Thibaut Courtois",
+                "position": 1,
+                "id_team": 138,
+                "points": 1,
+                "avg": 1,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1757262653,
+                "streak": [
+                    1
+                ],
+                "streak_sum": 1,
+                "value": 14606000,
+                "prev_value": 14698000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 21909000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/10295.png?version=20250907183053",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/138.png?version=20250918",
+                "clausesRank": 144,
+                "match_info": {
+                    "is_home": false,
+                    "rival_team_id": 1411,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1411.png?version=20250918"
+                }
+            },
+            {
+                "id": 28909,
+                "name": "Jonathan David",
+                "position": 4,
+                "id_team": 126,
+                "points": 1,
+                "avg": 1,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1724932104,
+                "streak": [
+                    1
+                ],
+                "streak_sum": 1,
+                "value": 10706000,
+                "prev_value": 10799000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 16059000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/28909.png?version=20240829134824",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/126.png?version=20250918",
+                "clausesRank": 369,
+                "match_info": {
+                    "is_home": false,
+                    "rival_team_id": 641,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/641.png?version=20250918"
+                }
+            },
+            {
+                "id": 4125,
+                "name": "Jonathan Tah",
+                "position": 2,
+                "id_team": 116,
+                "points": 1,
+                "avg": 1,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1740414558,
+                "streak": [
+                    1
+                ],
+                "streak_sum": 1,
+                "value": 9987000,
+                "prev_value": 9939000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 14980500,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/4125.png?version=20250224172918",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/116.png?version=20250918",
+                "clausesRank": 184,
+                "match_info": {
+                    "is_home": false,
+                    "rival_team_id": 1412,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1412.png?version=20250918"
+                }
+            },
+            {
+                "id": 52206,
+                "name": "Noni Madueke",
+                "position": 4,
+                "id_team": 111,
+                "points": 1,
+                "avg": 1,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1756491551,
+                "streak": [
+                    1
+                ],
+                "streak_sum": 1,
+                "value": 8678000,
+                "prev_value": 8654000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 13017000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/52206.png?version=20250829201911",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/111.png?version=20250918",
+                "clausesRank": 198,
+                "match_info": {
+                    "is_home": true,
+                    "rival_team_id": 273,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/273.png?version=20250918"
+                }
+            },
+            {
+                "id": 17863,
+                "name": "Marten de Roon",
+                "position": 3,
+                "id_team": 403,
+                "points": 1,
+                "avg": 1,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1721995531,
+                "streak": [
+                    1
+                ],
+                "streak_sum": 1,
+                "value": 6357000,
+                "prev_value": 6401000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 9535500,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/17863.png?version=20240726140531",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/403.png?version=20250918",
+                "clausesRank": 353,
+                "match_info": {
+                    "is_home": true,
+                    "rival_team_id": 122,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/122.png?version=20250918"
+                }
+            },
+            {
+                "id": 18117,
+                "name": "Benjamin Pavard",
+                "position": 2,
+                "id_team": 514,
+                "points": 1,
+                "avg": 1,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1740421985,
+                "streak": [
+                    1
+                ],
+                "streak_sum": 1,
+                "value": 6210000,
+                "prev_value": 6240000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 9315000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/18117.png?version=20250224193305",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/514.png?version=20250918",
+                "clausesRank": 341,
+                "match_info": {
+                    "is_home": true,
+                    "rival_team_id": 343,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/343.png?version=20250918"
+                }
+            },
+            {
+                "id": 23196,
+                "name": "Lazar Samardzic",
+                "position": 3,
+                "id_team": 403,
+                "points": 1,
+                "avg": 1,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1725282045,
+                "streak": [
+                    1
+                ],
+                "streak_sum": 1,
+                "value": 6013000,
+                "prev_value": 6156000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 9019500,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/23196.png?version=20240902150045",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/403.png?version=20250918",
+                "clausesRank": null,
+                "match_info": {
+                    "is_home": true,
+                    "rival_team_id": 122,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/122.png?version=20250918"
+                }
+            },
+            {
+                "id": 59333,
+                "name": "Mika Biereth",
+                "position": 4,
+                "id_team": 132,
+                "points": 1,
+                "avg": 1,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1757264047,
+                "streak": [
+                    1
+                ],
+                "streak_sum": 1,
+                "value": 5497000,
+                "prev_value": 5514000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 8245500,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/59333.png?version=20250907185407",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/132.png?version=20250918",
+                "clausesRank": 312,
+                "match_info": {
+                    "is_home": true,
+                    "rival_team_id": 131,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/131.png?version=20250918"
+                }
+            },
+            {
+                "id": 10487,
+                "name": "Mario Pašalić",
+                "position": 3,
+                "id_team": 403,
+                "points": 1,
+                "avg": 1,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1721995513,
+                "streak": [
+                    1
+                ],
+                "streak_sum": 1,
+                "value": 5492000,
+                "prev_value": 5474000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 8238000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/10487.png?version=20240726140513",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/403.png?version=20250918",
+                "clausesRank": 291,
+                "match_info": {
+                    "is_home": true,
+                    "rival_team_id": 122,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/122.png?version=20250918"
+                }
+            },
+            {
+                "id": 17895,
+                "name": "Nicolas Pépé",
+                "position": 4,
+                "id_team": 641,
+                "points": 1,
+                "avg": 1,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1757220345,
+                "streak": [
+                    1
+                ],
+                "streak_sum": 1,
+                "value": 5450000,
+                "prev_value": 5411000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 8175000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/17895.png?version=20250907064545",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/641.png?version=20250918",
+                "clausesRank": 41,
+                "match_info": {
+                    "is_home": true,
+                    "rival_team_id": 126,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/126.png?version=20250918"
+                }
+            },
+            {
+                "id": 3958,
+                "name": "Oluwatosin Adarabioyo",
+                "position": 2,
+                "id_team": 271,
+                "points": 1,
+                "avg": 1,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1755542271,
+                "streak": [
+                    1
+                ],
+                "streak_sum": 1,
+                "value": 5447000,
+                "prev_value": 5392000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 8170500,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/3958.png?version=20250818203751",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/271.png?version=20250918",
+                "clausesRank": 219,
+                "match_info": {
+                    "is_home": true,
+                    "rival_team_id": 117,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/117.png?version=20250918"
+                }
+            },
+            {
+                "id": 28830,
+                "name": "Pierre Kalulu",
+                "position": 2,
+                "id_team": 126,
+                "points": 1,
+                "avg": 1,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1757265083,
+                "streak": [
+                    1
+                ],
+                "streak_sum": 1,
+                "value": 5131000,
+                "prev_value": 5183000,
+                "id_uc": 14839528,
+                "uc_name": "ER17",
+                "clause": 7696500,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/28830.png?version=20250907191123",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/126.png?version=20250918",
+                "clausesRank": 346,
+                "match_info": {
+                    "is_home": false,
+                    "rival_team_id": 641,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/641.png?version=20250918"
+                }
+            },
+            {
+                "id": 17967,
+                "name": "Takumi Minamino",
+                "position": 4,
+                "id_team": 132,
+                "points": 1,
+                "avg": 1,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1757264211,
+                "streak": [
+                    1
+                ],
+                "streak_sum": 1,
+                "value": 5040000,
+                "prev_value": 5075000,
+                "id_uc": 14860828,
+                "uc_name": "Hector",
+                "clause": 7560000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/17967.png?version=20250907185651",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/132.png?version=20250918",
+                "clausesRank": 325,
+                "match_info": {
+                    "is_home": true,
+                    "rival_team_id": 131,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/131.png?version=20250918"
+                }
+            },
+            {
+                "id": 49127,
+                "name": "Fredrik Aursnes",
+                "position": 3,
+                "id_team": 117,
+                "points": 1,
+                "avg": 1,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1728840435,
+                "streak": [
+                    1
+                ],
+                "streak_sum": 1,
+                "value": 5016000,
+                "prev_value": 5090000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 7524000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/49127.png?version=20241013192715",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/117.png?version=20250918",
+                "clausesRank": 287,
+                "match_info": {
+                    "is_home": false,
+                    "rival_team_id": 271,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/271.png?version=20250918"
+                }
+            },
+            {
+                "id": 13191,
+                "name": "Lois Openda",
+                "position": 4,
+                "id_team": 126,
+                "points": 1,
+                "avg": 1,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1757265056,
+                "streak": [
+                    1
+                ],
+                "streak_sum": 1,
+                "value": 4990000,
+                "prev_value": 4955000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 7485000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/13191.png?version=20250907191056",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/126.png?version=20250918",
+                "clausesRank": 356,
+                "match_info": {
+                    "is_home": false,
+                    "rival_team_id": 641,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/641.png?version=20250918"
+                }
+            },
+            {
+                "id": 65225,
+                "name": "Aitor Paredes",
+                "position": 2,
+                "id_team": 1409,
+                "points": 1,
+                "avg": 1,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1755537438,
+                "streak": [
+                    1
+                ],
+                "streak_sum": 1,
+                "value": 4962000,
+                "prev_value": 5081000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 7443000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/65225.png?version=20250818191718",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1409.png?version=20250918",
+                "clausesRank": 458,
+                "match_info": {
+                    "is_home": false,
+                    "rival_team_id": 119,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/119.png?version=20250918"
+                }
+            },
+            {
+                "id": 52051,
+                "name": "Andrey Santos",
+                "position": 3,
+                "id_team": 271,
+                "points": 1,
+                "avg": 1,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1757265998,
+                "streak": [
+                    1
+                ],
+                "streak_sum": 1,
+                "value": 4167000,
+                "prev_value": 4355000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 6250500,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/52051.png?version=20250907192638",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/271.png?version=20250918",
+                "clausesRank": null,
+                "match_info": {
+                    "is_home": true,
+                    "rival_team_id": 117,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/117.png?version=20250918"
+                }
+            },
+            {
+                "id": 65335,
+                "name": "Santi Comesaña",
+                "position": 3,
+                "id_team": 641,
+                "points": 1,
+                "avg": 1,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1755894865,
+                "streak": [
+                    1
+                ],
+                "streak_sum": 1,
+                "value": 3182000,
+                "prev_value": 3178000,
+                "id_uc": 14839528,
+                "uc_name": "ER17",
+                "clause": 4773000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/65335.png?version=20250822223425",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/641.png?version=20250918",
+                "clausesRank": 134,
+                "match_info": {
+                    "is_home": true,
+                    "rival_team_id": 126,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/126.png?version=20250918"
+                }
+            },
+            {
+                "id": 61122,
+                "name": "Renato Veiga",
+                "position": 2,
+                "id_team": 641,
+                "points": 1,
+                "avg": 1,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1738576448,
+                "streak": [
+                    1
+                ],
+                "streak_sum": 1,
+                "value": 2923000,
+                "prev_value": 2931000,
+                "id_uc": 14839470,
+                "uc_name": "Ernestrong",
+                "clause": 4384500,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/61122.png?version=20250203105408",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/641.png?version=20250918",
+                "clausesRank": 439,
+                "match_info": {
+                    "is_home": true,
+                    "rival_team_id": 126,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/126.png?version=20250918"
+                }
+            },
+            {
+                "id": 23198,
+                "name": "Alexander Sørloth",
+                "position": 4,
+                "id_team": 112,
+                "points": 1,
+                "avg": 1,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1723043132,
+                "streak": [
+                    1
+                ],
+                "streak_sum": 1,
+                "value": 2755000,
+                "prev_value": 2664000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 4132500,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/23198.png?version=20240807170532",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/112.png?version=20250918",
+                "clausesRank": 34,
+                "match_info": {
+                    "is_home": true,
+                    "rival_team_id": 1125,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1125.png?version=20250918"
+                }
+            },
+            {
+                "id": 48768,
+                "name": "Randal Kolo Muani",
+                "position": 4,
+                "id_team": 142,
+                "points": 1,
+                "avg": 1,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1757220584,
+                "streak": [
+                    1
+                ],
+                "streak_sum": 1,
+                "value": 2654000,
+                "prev_value": 2592000,
+                "id_uc": 14839470,
+                "uc_name": "Ernestrong",
+                "clause": 7962000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/48768.png?version=20250907064944",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/142.png?version=20250918",
+                "clausesRank": 69,
+                "match_info": {
+                    "is_home": false,
+                    "rival_team_id": 1413,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1413.png?version=20250918"
+                }
+            },
+            {
+                "id": 15045,
+                "name": "Kasper Dolberg",
+                "position": 4,
+                "id_team": 343,
+                "points": 1,
+                "avg": 1,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1662028453,
+                "streak": [
+                    1
+                ],
+                "streak_sum": 1,
+                "value": 2242000,
+                "prev_value": 2326000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 3363000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/15045.png?version=20220901123413",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/343.png?version=20250918",
+                "clausesRank": null,
+                "match_info": {
+                    "is_home": false,
+                    "rival_team_id": 514,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/514.png?version=20250918"
+                }
+            },
+            {
+                "id": 65279,
+                "name": "Amir Murillo",
+                "position": 2,
+                "id_team": 514,
+                "points": 1,
+                "avg": 1,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1755619349,
+                "streak": [
+                    1
+                ],
+                "streak_sum": 1,
+                "value": 1954000,
+                "prev_value": 2034000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 2931000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/65279.png?version=20250819180229",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/514.png?version=20250918",
+                "clausesRank": null,
+                "match_info": {
+                    "is_home": true,
+                    "rival_team_id": 343,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/343.png?version=20250918"
+                }
+            },
+            {
+                "id": 24741,
+                "name": "João Mário",
+                "position": 2,
+                "id_team": 126,
+                "points": 1,
+                "avg": 1,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1757265031,
+                "streak": [
+                    1
+                ],
+                "streak_sum": 1,
+                "value": 1942000,
+                "prev_value": 1973000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 2913000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/24741.png?version=20250907191031",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/126.png?version=20250918",
+                "clausesRank": 398,
+                "match_info": {
+                    "is_home": false,
+                    "rival_team_id": 641,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/641.png?version=20250918"
+                }
+            },
+            {
+                "id": 14602,
+                "name": "Éder Militão",
+                "position": 2,
+                "id_team": 138,
+                "points": 1,
+                "avg": 1,
+                "status": null,
+                "id_competition": 6,
+                "ts_pic": 1757262349,
+                "streak": [
+                    1
+                ],
+                "streak_sum": 1,
+                "value": 1740000,
+                "prev_value": 1666000,
+                "id_uc": null,
+                "uc_name": null,
+                "clause": 2610000,
+                "shield": 0,
+                "fav": 0,
+                "id_market": null,
+                "is_mine": 0,
+                "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14602.png?version=20250907182549",
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/138.png?version=20250918",
+                "clausesRank": 2,
+                "match_info": {
+                    "is_home": false,
+                    "rival_team_id": 1411,
+                    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1411.png?version=20250918"
+                }
+            }
+        ],
+        "teams": [
+            {
+                "id": 343,
+                "name": "Ajax"
+            },
+            {
+                "id": 111,
+                "name": "Arsenal"
+            },
+            {
+                "id": 403,
+                "name": "Atalanta"
+            },
+            {
+                "id": 1409,
+                "name": "Athletic Club"
+            },
+            {
+                "id": 112,
+                "name": "Atlético"
+            },
+            {
+                "id": 113,
+                "name": "Barcelona"
+            },
+            {
+                "id": 115,
+                "name": "Bayer Leverkusen"
+            },
+            {
+                "id": 116,
+                "name": "Bayern München"
+            },
+            {
+                "id": 117,
+                "name": "Benfica"
+            },
+            {
+                "id": 1413,
+                "name": "Bodø/Glimt"
+            },
+            {
+                "id": 119,
+                "name": "Borussia Dortmund"
+            },
+            {
+                "id": 271,
+                "name": "Chelsea"
+            },
+            {
+                "id": 122,
+                "name": "Club Brugge"
+            },
+            {
+                "id": 1125,
+                "name": "Eintracht Frankfurt"
+            },
+            {
+                "id": 332,
+                "name": "Galatasaray"
+            },
+            {
+                "id": 330,
+                "name": "Internazionale"
+            },
+            {
+                "id": 126,
+                "name": "Juventus"
+            },
+            {
+                "id": 1411,
+                "name": "Kairat Almaty"
+            },
+            {
+                "id": 127,
+                "name": "København"
+            },
+            {
+                "id": 282,
+                "name": "Liverpool"
+            },
+            {
+                "id": 131,
+                "name": "Manchester City"
+            },
+            {
+                "id": 132,
+                "name": "Monaco"
+            },
+            {
+                "id": 133,
+                "name": "Napoli"
+            },
+            {
+                "id": 1225,
+                "name": "Newcastle United"
+            },
+            {
+                "id": 273,
+                "name": "Olympiakos"
+            },
+            {
+                "id": 514,
+                "name": "Olympique Marseille"
+            },
+            {
+                "id": 1412,
+                "name": "Pafos"
+            },
+            {
+                "id": 135,
+                "name": "Paris Saint-Germain"
+            },
+            {
+                "id": 137,
+                "name": "PSV Eindhoven"
+            },
+            {
+                "id": 280,
+                "name": "Qarabağ"
+            },
+            {
+                "id": 138,
+                "name": "Real Madrid"
+            },
+            {
+                "id": 431,
+                "name": "Slavia Praha"
+            },
+            {
+                "id": 141,
+                "name": "Sporting CP"
+            },
+            {
+                "id": 142,
+                "name": "Tottenham Hotspur"
+            },
+            {
+                "id": 1410,
+                "name": "Union SG"
+            },
+            {
+                "id": 641,
+                "name": "Villarreal"
+            }
+        ],
+        "owners": [
+            {
+                "id": 14843797,
+                "name": "Camilo Sanchez"
+            },
+            {
+                "id": 14906099,
+                "name": "Carlos"
+            },
+            {
+                "id": 14844828,
+                "name": "Carluchin Verde"
+            },
+            {
+                "id": 14852910,
+                "name": "El yuka"
+            },
+            {
+                "id": 14839528,
+                "name": "ER17"
+            },
+            {
+                "id": 14839470,
+                "name": "Ernestrong"
+            },
+            {
+                "id": 14860828,
+                "name": "Hector"
+            },
+            {
+                "id": 14851355,
+                "name": "Luis Yoel"
+            },
+            {
+                "id": 14841413,
+                "name": "Mailo 🦊📸"
+            },
+            {
+                "id": 14838945,
+                "name": "NN LEZKNO"
+            },
+            {
+                "id": 14840668,
+                "name": "Vitinho"
+            }
+        ],
+        "isAjax": true
+    }
+}

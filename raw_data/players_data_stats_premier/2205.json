@@ -1,0 +1,1724 @@
+{
+    "status": "ok",
+    "data": {
+        "player": {
+            "id": 2205,
+            "name": "Jordan Pickford",
+            "position": 1,
+            "points": 22,
+            "avg": 5.5,
+            "status": null,
+            "id_competition": 3,
+            "injury": [],
+            "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/2205.png?version=20240118203410",
+            "isFavorite": 0,
+            "value": 11275000,
+            "previousValue": 11315000,
+            "videoFrame": null,
+            "team": {
+                "id": 56,
+                "name": "Everton",
+                "logoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/56.png?version=20250919"
+            },
+            "owner": {
+                "id": null,
+                "id_community": null,
+                "name": null,
+                "avatar": {
+                    "color": 0,
+                    "initials": "?",
+                    "pic": "https://cdn-mister.mundodeportivo.com/file/cdn-mister/app-icon.png"
+                }
+            },
+            "transfer": {
+                "date": false,
+                "origin": null,
+                "price": null
+            },
+            "clause": {
+                "floor": 11275000,
+                "multiplier": 1.5,
+                "default": 0,
+                "shield": 0,
+                "tier": 4,
+                "shield2WeeksSku": "shield_t4_2w",
+                "shield1MonthSku": "shield_t4_1m",
+                "value": 16912500,
+                "percentage": 50
+            },
+            "market": {
+                "id": null,
+                "isPublic": null,
+                "price": 11275000,
+                "loanable": null
+            },
+            "bid": {
+                "isActive": 0,
+                "amount": null,
+                "input": null,
+                "barter": [],
+                "type": null,
+                "days": null
+            },
+            "loan": [],
+            "bio": {
+                "age": 31,
+                "country": {
+                    "flag": "🇪🇳",
+                    "country": "EN"
+                },
+                "height": 185,
+                "weight": 77
+            },
+            "clausesRanking": 128
+        },
+        "id": 2205,
+        "player_extra": {
+            "matches": 4,
+            "goals": 0,
+            "cards": 0
+        },
+        "points": [],
+        "points_history": [
+            {
+                "season": "25/26",
+                "points": 22,
+                "avg": 5.5,
+                "id_team": 56,
+                "last_gameweek": 4,
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/56.png?version=20250919"
+            },
+            {
+                "season": "24/25",
+                "points": 219,
+                "avg": 5.7632,
+                "id_team": 56,
+                "last_gameweek": 38,
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/56.png?version=20250919"
+            },
+            {
+                "season": "23/24",
+                "points": 217,
+                "avg": 5.7105,
+                "id_team": 56,
+                "last_gameweek": 38,
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/56.png?version=20250919"
+            },
+            {
+                "season": "22/23",
+                "points": 155,
+                "avg": 4.1892,
+                "id_team": 56,
+                "last_gameweek": 38,
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/56.png?version=20250919"
+            },
+            {
+                "season": "21/22",
+                "points": 140,
+                "avg": 4,
+                "id_team": 56,
+                "last_gameweek": 37,
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/56.png?version=20250919"
+            },
+            {
+                "season": "20/21",
+                "points": 135,
+                "avg": 4.3548,
+                "id_team": 56,
+                "last_gameweek": 38,
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/56.png?version=20250919"
+            },
+            {
+                "season": "19/20",
+                "points": 128,
+                "avg": 3.3684,
+                "id_team": 56,
+                "last_gameweek": 38,
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/56.png?version=20250919"
+            },
+            {
+                "season": "18/19",
+                "points": 131,
+                "avg": 3.4474,
+                "id_team": 56,
+                "last_gameweek": 38,
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/56.png?version=20250919"
+            },
+            {
+                "season": "17/18",
+                "points": 160,
+                "avg": 4.2105,
+                "id_team": 56,
+                "last_gameweek": 38,
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/56.png?version=20250919"
+            },
+            {
+                "season": "16/17",
+                "points": 124,
+                "avg": 4.2759,
+                "id_team": 65,
+                "last_gameweek": 38,
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/65.png?version=20250919"
+            }
+        ],
+        "values": [
+            {
+                "time": "Un día",
+                "value": 11315000,
+                "change": -40000,
+                "sign": -40
+            },
+            {
+                "time": "Una semana",
+                "value": 11448000,
+                "change": -173000,
+                "sign": -173
+            },
+            {
+                "time": "Un mes",
+                "value": 12296000,
+                "change": -1021000,
+                "sign": "-1.021.000"
+            },
+            {
+                "time": "Un año",
+                "value": 11170000,
+                "change": 105000,
+                "sign": 105
+            }
+        ],
+        "values_chart": {
+            "points": [
+                {
+                    "value": 11170000,
+                    "date": "19 sept 2024"
+                },
+                {
+                    "value": 11085000,
+                    "date": "20 sept 2024"
+                },
+                {
+                    "value": 10979000,
+                    "date": "21 sept 2024"
+                },
+                {
+                    "value": 10933000,
+                    "date": "22 sept 2024"
+                },
+                {
+                    "value": 10861000,
+                    "date": "23 sept 2024"
+                },
+                {
+                    "value": 10827000,
+                    "date": "24 sept 2024"
+                },
+                {
+                    "value": 10784000,
+                    "date": "25 sept 2024"
+                },
+                {
+                    "value": 10726000,
+                    "date": "26 sept 2024"
+                },
+                {
+                    "value": 10657000,
+                    "date": "27 sept 2024"
+                },
+                {
+                    "value": 10571000,
+                    "date": "28 sept 2024"
+                },
+                {
+                    "value": 10506000,
+                    "date": "29 sept 2024"
+                },
+                {
+                    "value": 10435000,
+                    "date": "30 sept 2024"
+                },
+                {
+                    "value": 10374000,
+                    "date": "1 oct 2024"
+                },
+                {
+                    "value": 10344000,
+                    "date": "2 oct 2024"
+                },
+                {
+                    "value": 10314000,
+                    "date": "3 oct 2024"
+                },
+                {
+                    "value": 10262000,
+                    "date": "4 oct 2024"
+                },
+                {
+                    "value": 10206000,
+                    "date": "5 oct 2024"
+                },
+                {
+                    "value": 10195000,
+                    "date": "6 oct 2024"
+                },
+                {
+                    "value": 10194000,
+                    "date": "7 oct 2024"
+                },
+                {
+                    "value": 10222000,
+                    "date": "8 oct 2024"
+                },
+                {
+                    "value": 10241000,
+                    "date": "9 oct 2024"
+                },
+                {
+                    "value": 10262000,
+                    "date": "10 oct 2024"
+                },
+                {
+                    "value": 10276000,
+                    "date": "11 oct 2024"
+                },
+                {
+                    "value": 10284000,
+                    "date": "12 oct 2024"
+                },
+                {
+                    "value": 10284000,
+                    "date": "13 oct 2024"
+                },
+                {
+                    "value": 10279000,
+                    "date": "14 oct 2024"
+                },
+                {
+                    "value": 10253000,
+                    "date": "15 oct 2024"
+                },
+                {
+                    "value": 10213000,
+                    "date": "16 oct 2024"
+                },
+                {
+                    "value": 10196000,
+                    "date": "17 oct 2024"
+                },
+                {
+                    "value": 10163000,
+                    "date": "18 oct 2024"
+                },
+                {
+                    "value": 10104000,
+                    "date": "19 oct 2024"
+                },
+                {
+                    "value": 10055000,
+                    "date": "20 oct 2024"
+                },
+                {
+                    "value": 10001000,
+                    "date": "21 oct 2024"
+                },
+                {
+                    "value": 9957000,
+                    "date": "22 oct 2024"
+                },
+                {
+                    "value": 9984000,
+                    "date": "23 oct 2024"
+                },
+                {
+                    "value": 10016000,
+                    "date": "24 oct 2024"
+                },
+                {
+                    "value": 9986000,
+                    "date": "25 oct 2024"
+                },
+                {
+                    "value": 9940000,
+                    "date": "26 oct 2024"
+                },
+                {
+                    "value": 9849000,
+                    "date": "27 oct 2024"
+                },
+                {
+                    "value": 9838000,
+                    "date": "28 oct 2024"
+                },
+                {
+                    "value": 9912000,
+                    "date": "29 oct 2024"
+                },
+                {
+                    "value": 10027000,
+                    "date": "30 oct 2024"
+                },
+                {
+                    "value": 10022000,
+                    "date": "31 oct 2024"
+                },
+                {
+                    "value": 10008000,
+                    "date": "1 nov 2024"
+                },
+                {
+                    "value": 9956000,
+                    "date": "2 nov 2024"
+                },
+                {
+                    "value": 9838000,
+                    "date": "3 nov 2024"
+                },
+                {
+                    "value": 9725000,
+                    "date": "4 nov 2024"
+                },
+                {
+                    "value": 9577000,
+                    "date": "5 nov 2024"
+                },
+                {
+                    "value": 9538000,
+                    "date": "6 nov 2024"
+                },
+                {
+                    "value": 9453000,
+                    "date": "7 nov 2024"
+                },
+                {
+                    "value": 9380000,
+                    "date": "8 nov 2024"
+                },
+                {
+                    "value": 9237000,
+                    "date": "9 nov 2024"
+                },
+                {
+                    "value": 9262000,
+                    "date": "10 nov 2024"
+                },
+                {
+                    "value": 9361000,
+                    "date": "11 nov 2024"
+                },
+                {
+                    "value": 9511000,
+                    "date": "12 nov 2024"
+                },
+                {
+                    "value": 9650000,
+                    "date": "13 nov 2024"
+                },
+                {
+                    "value": 9796000,
+                    "date": "14 nov 2024"
+                },
+                {
+                    "value": 9932000,
+                    "date": "15 nov 2024"
+                },
+                {
+                    "value": 10043000,
+                    "date": "16 nov 2024"
+                },
+                {
+                    "value": 10058000,
+                    "date": "17 nov 2024"
+                },
+                {
+                    "value": 10056000,
+                    "date": "18 nov 2024"
+                },
+                {
+                    "value": 9984000,
+                    "date": "19 nov 2024"
+                },
+                {
+                    "value": 10023000,
+                    "date": "20 nov 2024"
+                },
+                {
+                    "value": 10018000,
+                    "date": "21 nov 2024"
+                },
+                {
+                    "value": 9988000,
+                    "date": "22 nov 2024"
+                },
+                {
+                    "value": 9979000,
+                    "date": "23 nov 2024"
+                },
+                {
+                    "value": 9971000,
+                    "date": "24 nov 2024"
+                },
+                {
+                    "value": 9999000,
+                    "date": "25 nov 2024"
+                },
+                {
+                    "value": 10090000,
+                    "date": "26 nov 2024"
+                },
+                {
+                    "value": 10120000,
+                    "date": "27 nov 2024"
+                },
+                {
+                    "value": 10143000,
+                    "date": "28 nov 2024"
+                },
+                {
+                    "value": 10164000,
+                    "date": "29 nov 2024"
+                },
+                {
+                    "value": 10161000,
+                    "date": "30 nov 2024"
+                },
+                {
+                    "value": 10159000,
+                    "date": "1 dic 2024"
+                },
+                {
+                    "value": 10145000,
+                    "date": "2 dic 2024"
+                },
+                {
+                    "value": 10161000,
+                    "date": "3 dic 2024"
+                },
+                {
+                    "value": 10156000,
+                    "date": "4 dic 2024"
+                },
+                {
+                    "value": 10150000,
+                    "date": "5 dic 2024"
+                },
+                {
+                    "value": 10173000,
+                    "date": "6 dic 2024"
+                },
+                {
+                    "value": 10173000,
+                    "date": "7 dic 2024"
+                },
+                {
+                    "value": 10185000,
+                    "date": "8 dic 2024"
+                },
+                {
+                    "value": 10204000,
+                    "date": "9 dic 2024"
+                },
+                {
+                    "value": 10220000,
+                    "date": "10 dic 2024"
+                },
+                {
+                    "value": 10257000,
+                    "date": "11 dic 2024"
+                },
+                {
+                    "value": 10288000,
+                    "date": "12 dic 2024"
+                },
+                {
+                    "value": 10306000,
+                    "date": "13 dic 2024"
+                },
+                {
+                    "value": 10301000,
+                    "date": "14 dic 2024"
+                },
+                {
+                    "value": 10368000,
+                    "date": "15 dic 2024"
+                },
+                {
+                    "value": 10442000,
+                    "date": "16 dic 2024"
+                },
+                {
+                    "value": 10518000,
+                    "date": "17 dic 2024"
+                },
+                {
+                    "value": 10597000,
+                    "date": "18 dic 2024"
+                },
+                {
+                    "value": 10668000,
+                    "date": "19 dic 2024"
+                },
+                {
+                    "value": 10763000,
+                    "date": "20 dic 2024"
+                },
+                {
+                    "value": 10831000,
+                    "date": "21 dic 2024"
+                },
+                {
+                    "value": 10878000,
+                    "date": "22 dic 2024"
+                },
+                {
+                    "value": 10961000,
+                    "date": "23 dic 2024"
+                },
+                {
+                    "value": 11058000,
+                    "date": "24 dic 2024"
+                },
+                {
+                    "value": 11148000,
+                    "date": "25 dic 2024"
+                },
+                {
+                    "value": 11197000,
+                    "date": "26 dic 2024"
+                },
+                {
+                    "value": 11294000,
+                    "date": "27 dic 2024"
+                },
+                {
+                    "value": 11391000,
+                    "date": "28 dic 2024"
+                },
+                {
+                    "value": 11490000,
+                    "date": "29 dic 2024"
+                },
+                {
+                    "value": 11586000,
+                    "date": "30 dic 2024"
+                },
+                {
+                    "value": 11673000,
+                    "date": "31 dic 2024"
+                },
+                {
+                    "value": 11778000,
+                    "date": "1 ene 2025"
+                },
+                {
+                    "value": 11872000,
+                    "date": "2 ene 2025"
+                },
+                {
+                    "value": 11980000,
+                    "date": "3 ene 2025"
+                },
+                {
+                    "value": 12051000,
+                    "date": "4 ene 2025"
+                },
+                {
+                    "value": 12173000,
+                    "date": "5 ene 2025"
+                },
+                {
+                    "value": 12297000,
+                    "date": "6 ene 2025"
+                },
+                {
+                    "value": 12418000,
+                    "date": "7 ene 2025"
+                },
+                {
+                    "value": 12541000,
+                    "date": "8 ene 2025"
+                },
+                {
+                    "value": 12658000,
+                    "date": "9 ene 2025"
+                },
+                {
+                    "value": 12768000,
+                    "date": "10 ene 2025"
+                },
+                {
+                    "value": 12878000,
+                    "date": "11 ene 2025"
+                },
+                {
+                    "value": 12972000,
+                    "date": "12 ene 2025"
+                },
+                {
+                    "value": 13050000,
+                    "date": "13 ene 2025"
+                },
+                {
+                    "value": 13138000,
+                    "date": "14 ene 2025"
+                },
+                {
+                    "value": 13218000,
+                    "date": "15 ene 2025"
+                },
+                {
+                    "value": 13326000,
+                    "date": "16 ene 2025"
+                },
+                {
+                    "value": 13427000,
+                    "date": "17 ene 2025"
+                },
+                {
+                    "value": 13520000,
+                    "date": "18 ene 2025"
+                },
+                {
+                    "value": 13618000,
+                    "date": "19 ene 2025"
+                },
+                {
+                    "value": 13733000,
+                    "date": "20 ene 2025"
+                },
+                {
+                    "value": 13843000,
+                    "date": "21 ene 2025"
+                },
+                {
+                    "value": 13968000,
+                    "date": "22 ene 2025"
+                },
+                {
+                    "value": 14088000,
+                    "date": "23 ene 2025"
+                },
+                {
+                    "value": 14212000,
+                    "date": "24 ene 2025"
+                },
+                {
+                    "value": 14282000,
+                    "date": "25 ene 2025"
+                },
+                {
+                    "value": 14363000,
+                    "date": "26 ene 2025"
+                },
+                {
+                    "value": 14401000,
+                    "date": "27 ene 2025"
+                },
+                {
+                    "value": 14482000,
+                    "date": "28 ene 2025"
+                },
+                {
+                    "value": 14573000,
+                    "date": "29 ene 2025"
+                },
+                {
+                    "value": 14619000,
+                    "date": "30 ene 2025"
+                },
+                {
+                    "value": 14638000,
+                    "date": "31 ene 2025"
+                },
+                {
+                    "value": 14657000,
+                    "date": "1 feb 2025"
+                },
+                {
+                    "value": 14724000,
+                    "date": "2 feb 2025"
+                },
+                {
+                    "value": 14820000,
+                    "date": "3 feb 2025"
+                },
+                {
+                    "value": 14907000,
+                    "date": "4 feb 2025"
+                },
+                {
+                    "value": 15019000,
+                    "date": "5 feb 2025"
+                },
+                {
+                    "value": 15040000,
+                    "date": "6 feb 2025"
+                },
+                {
+                    "value": 15037000,
+                    "date": "7 feb 2025"
+                },
+                {
+                    "value": 15017000,
+                    "date": "8 feb 2025"
+                },
+                {
+                    "value": 14996000,
+                    "date": "9 feb 2025"
+                },
+                {
+                    "value": 14982000,
+                    "date": "10 feb 2025"
+                },
+                {
+                    "value": 15011000,
+                    "date": "11 feb 2025"
+                },
+                {
+                    "value": 15007000,
+                    "date": "12 feb 2025"
+                },
+                {
+                    "value": 15020000,
+                    "date": "13 feb 2025"
+                },
+                {
+                    "value": 15026000,
+                    "date": "14 feb 2025"
+                },
+                {
+                    "value": 15007000,
+                    "date": "15 feb 2025"
+                },
+                {
+                    "value": 15010000,
+                    "date": "16 feb 2025"
+                },
+                {
+                    "value": 15028000,
+                    "date": "17 feb 2025"
+                },
+                {
+                    "value": 15039000,
+                    "date": "18 feb 2025"
+                },
+                {
+                    "value": 15049000,
+                    "date": "19 feb 2025"
+                },
+                {
+                    "value": 15052000,
+                    "date": "20 feb 2025"
+                },
+                {
+                    "value": 15052000,
+                    "date": "21 feb 2025"
+                },
+                {
+                    "value": 15044000,
+                    "date": "22 feb 2025"
+                },
+                {
+                    "value": 15013000,
+                    "date": "23 feb 2025"
+                },
+                {
+                    "value": 15025000,
+                    "date": "24 feb 2025"
+                },
+                {
+                    "value": 15025000,
+                    "date": "25 feb 2025"
+                },
+                {
+                    "value": 14984000,
+                    "date": "26 feb 2025"
+                },
+                {
+                    "value": 15011000,
+                    "date": "27 feb 2025"
+                },
+                {
+                    "value": 14998000,
+                    "date": "28 feb 2025"
+                },
+                {
+                    "value": 15041000,
+                    "date": "1 mar 2025"
+                },
+                {
+                    "value": 14994000,
+                    "date": "2 mar 2025"
+                },
+                {
+                    "value": 14994000,
+                    "date": "3 mar 2025"
+                },
+                {
+                    "value": 15048000,
+                    "date": "4 mar 2025"
+                },
+                {
+                    "value": 15020000,
+                    "date": "5 mar 2025"
+                },
+                {
+                    "value": 14989000,
+                    "date": "6 mar 2025"
+                },
+                {
+                    "value": 14968000,
+                    "date": "7 mar 2025"
+                },
+                {
+                    "value": 14935000,
+                    "date": "8 mar 2025"
+                },
+                {
+                    "value": 14867000,
+                    "date": "9 mar 2025"
+                },
+                {
+                    "value": 14860000,
+                    "date": "10 mar 2025"
+                },
+                {
+                    "value": 14837000,
+                    "date": "11 mar 2025"
+                },
+                {
+                    "value": 14800000,
+                    "date": "12 mar 2025"
+                },
+                {
+                    "value": 14766000,
+                    "date": "13 mar 2025"
+                },
+                {
+                    "value": 14774000,
+                    "date": "14 mar 2025"
+                },
+                {
+                    "value": 14720000,
+                    "date": "15 mar 2025"
+                },
+                {
+                    "value": 14610000,
+                    "date": "16 mar 2025"
+                },
+                {
+                    "value": 14601000,
+                    "date": "17 mar 2025"
+                },
+                {
+                    "value": 14641000,
+                    "date": "18 mar 2025"
+                },
+                {
+                    "value": 14683000,
+                    "date": "19 mar 2025"
+                },
+                {
+                    "value": 14731000,
+                    "date": "20 mar 2025"
+                },
+                {
+                    "value": 14816000,
+                    "date": "21 mar 2025"
+                },
+                {
+                    "value": 14894000,
+                    "date": "22 mar 2025"
+                },
+                {
+                    "value": 14931000,
+                    "date": "23 mar 2025"
+                },
+                {
+                    "value": 14908000,
+                    "date": "24 mar 2025"
+                },
+                {
+                    "value": 14931000,
+                    "date": "25 mar 2025"
+                },
+                {
+                    "value": 14975000,
+                    "date": "26 mar 2025"
+                },
+                {
+                    "value": 15008000,
+                    "date": "27 mar 2025"
+                },
+                {
+                    "value": 14977000,
+                    "date": "28 mar 2025"
+                },
+                {
+                    "value": 15032000,
+                    "date": "29 mar 2025"
+                },
+                {
+                    "value": 14985000,
+                    "date": "30 mar 2025"
+                },
+                {
+                    "value": 15030000,
+                    "date": "31 mar 2025"
+                },
+                {
+                    "value": 14978000,
+                    "date": "1 abr 2025"
+                },
+                {
+                    "value": 14951000,
+                    "date": "2 abr 2025"
+                },
+                {
+                    "value": 14976000,
+                    "date": "3 abr 2025"
+                },
+                {
+                    "value": 15038000,
+                    "date": "4 abr 2025"
+                },
+                {
+                    "value": 15053000,
+                    "date": "5 abr 2025"
+                },
+                {
+                    "value": 15041000,
+                    "date": "6 abr 2025"
+                },
+                {
+                    "value": 15002000,
+                    "date": "7 abr 2025"
+                },
+                {
+                    "value": 14960000,
+                    "date": "8 abr 2025"
+                },
+                {
+                    "value": 14960000,
+                    "date": "9 abr 2025"
+                },
+                {
+                    "value": 15007000,
+                    "date": "10 abr 2025"
+                },
+                {
+                    "value": 15012000,
+                    "date": "11 abr 2025"
+                },
+                {
+                    "value": 14981000,
+                    "date": "12 abr 2025"
+                },
+                {
+                    "value": 14993000,
+                    "date": "13 abr 2025"
+                },
+                {
+                    "value": 15055000,
+                    "date": "14 abr 2025"
+                },
+                {
+                    "value": 15040000,
+                    "date": "15 abr 2025"
+                },
+                {
+                    "value": 15046000,
+                    "date": "16 abr 2025"
+                },
+                {
+                    "value": 15050000,
+                    "date": "17 abr 2025"
+                },
+                {
+                    "value": 15081000,
+                    "date": "18 abr 2025"
+                },
+                {
+                    "value": 15075000,
+                    "date": "19 abr 2025"
+                },
+                {
+                    "value": 15071000,
+                    "date": "20 abr 2025"
+                },
+                {
+                    "value": 15080000,
+                    "date": "21 abr 2025"
+                },
+                {
+                    "value": 15095000,
+                    "date": "22 abr 2025"
+                },
+                {
+                    "value": 15108000,
+                    "date": "23 abr 2025"
+                },
+                {
+                    "value": 15132000,
+                    "date": "24 abr 2025"
+                },
+                {
+                    "value": 15146000,
+                    "date": "25 abr 2025"
+                },
+                {
+                    "value": 15157000,
+                    "date": "26 abr 2025"
+                },
+                {
+                    "value": 15210000,
+                    "date": "27 abr 2025"
+                },
+                {
+                    "value": 15264000,
+                    "date": "28 abr 2025"
+                },
+                {
+                    "value": 15305000,
+                    "date": "29 abr 2025"
+                },
+                {
+                    "value": 15347000,
+                    "date": "30 abr 2025"
+                },
+                {
+                    "value": 15382000,
+                    "date": "1 may 2025"
+                },
+                {
+                    "value": 15416000,
+                    "date": "2 may 2025"
+                },
+                {
+                    "value": 15425000,
+                    "date": "3 may 2025"
+                },
+                {
+                    "value": 15444000,
+                    "date": "4 may 2025"
+                },
+                {
+                    "value": 15459000,
+                    "date": "5 may 2025"
+                },
+                {
+                    "value": 15500000,
+                    "date": "6 may 2025"
+                },
+                {
+                    "value": 15543000,
+                    "date": "7 may 2025"
+                },
+                {
+                    "value": 15552000,
+                    "date": "8 may 2025"
+                },
+                {
+                    "value": 15569000,
+                    "date": "9 may 2025"
+                },
+                {
+                    "value": 15591000,
+                    "date": "10 may 2025"
+                },
+                {
+                    "value": 15609000,
+                    "date": "11 may 2025"
+                },
+                {
+                    "value": 15644000,
+                    "date": "12 may 2025"
+                },
+                {
+                    "value": 15665000,
+                    "date": "13 may 2025"
+                },
+                {
+                    "value": 15727000,
+                    "date": "14 may 2025"
+                },
+                {
+                    "value": 15766000,
+                    "date": "15 may 2025"
+                },
+                {
+                    "value": 15802000,
+                    "date": "16 may 2025"
+                },
+                {
+                    "value": 15810000,
+                    "date": "17 may 2025"
+                },
+                {
+                    "value": 15817000,
+                    "date": "18 may 2025"
+                },
+                {
+                    "value": 15809000,
+                    "date": "19 may 2025"
+                },
+                {
+                    "value": 15809000,
+                    "date": "20 may 2025"
+                },
+                {
+                    "value": 15834000,
+                    "date": "21 may 2025"
+                },
+                {
+                    "value": 15867000,
+                    "date": "22 may 2025"
+                },
+                {
+                    "value": 15908000,
+                    "date": "23 may 2025"
+                },
+                {
+                    "value": 15964000,
+                    "date": "24 may 2025"
+                },
+                {
+                    "value": 16027000,
+                    "date": "25 may 2025"
+                },
+                {
+                    "value": 16045000,
+                    "date": "26 may 2025"
+                },
+                {
+                    "value": 16045000,
+                    "date": "27 may 2025"
+                },
+                {
+                    "value": 16020000,
+                    "date": "28 may 2025"
+                },
+                {
+                    "value": 15970000,
+                    "date": "29 may 2025"
+                },
+                {
+                    "value": 15980000,
+                    "date": "30 may 2025"
+                },
+                {
+                    "value": 15930000,
+                    "date": "31 may 2025"
+                },
+                {
+                    "value": 15880000,
+                    "date": "1 jun 2025"
+                },
+                {
+                    "value": 15830000,
+                    "date": "2 jun 2025"
+                },
+                {
+                    "value": 15781000,
+                    "date": "3 jun 2025"
+                },
+                {
+                    "value": 15732000,
+                    "date": "4 jun 2025"
+                },
+                {
+                    "value": 15732000,
+                    "date": "5 jun 2025"
+                },
+                {
+                    "value": 15683000,
+                    "date": "6 jun 2025"
+                },
+                {
+                    "value": 15634000,
+                    "date": "7 jun 2025"
+                },
+                {
+                    "value": 15585000,
+                    "date": "8 jun 2025"
+                },
+                {
+                    "value": 15569000,
+                    "date": "9 jun 2025"
+                },
+                {
+                    "value": 15520000,
+                    "date": "10 jun 2025"
+                },
+                {
+                    "value": 15472000,
+                    "date": "11 jun 2025"
+                },
+                {
+                    "value": 15424000,
+                    "date": "12 jun 2025"
+                },
+                {
+                    "value": 15376000,
+                    "date": "13 jun 2025"
+                },
+                {
+                    "value": 15360000,
+                    "date": "14 jun 2025"
+                },
+                {
+                    "value": 15344000,
+                    "date": "15 jun 2025"
+                },
+                {
+                    "value": 15344000,
+                    "date": "16 jun 2025"
+                },
+                {
+                    "value": 15296000,
+                    "date": "17 jun 2025"
+                },
+                {
+                    "value": 15296000,
+                    "date": "18 jun 2025"
+                },
+                {
+                    "value": 15248000,
+                    "date": "19 jun 2025"
+                },
+                {
+                    "value": 15200000,
+                    "date": "20 jun 2025"
+                },
+                {
+                    "value": 15200000,
+                    "date": "21 jun 2025"
+                },
+                {
+                    "value": 15153000,
+                    "date": "22 jun 2025"
+                },
+                {
+                    "value": 15153000,
+                    "date": "23 jun 2025"
+                },
+                {
+                    "value": 15137000,
+                    "date": "24 jun 2025"
+                },
+                {
+                    "value": 15137000,
+                    "date": "25 jun 2025"
+                },
+                {
+                    "value": 15090000,
+                    "date": "26 jun 2025"
+                },
+                {
+                    "value": 15074000,
+                    "date": "27 jun 2025"
+                },
+                {
+                    "value": 15027000,
+                    "date": "28 jun 2025"
+                },
+                {
+                    "value": 15043000,
+                    "date": "29 jun 2025"
+                },
+                {
+                    "value": 14996000,
+                    "date": "30 jun 2025"
+                },
+                {
+                    "value": 14996000,
+                    "date": "1 jul 2025"
+                },
+                {
+                    "value": 15043000,
+                    "date": "2 jul 2025"
+                },
+                {
+                    "value": 15052000,
+                    "date": "3 jul 2025"
+                },
+                {
+                    "value": 15045000,
+                    "date": "4 jul 2025"
+                },
+                {
+                    "value": 15033000,
+                    "date": "5 jul 2025"
+                },
+                {
+                    "value": 15014000,
+                    "date": "6 jul 2025"
+                },
+                {
+                    "value": 14978000,
+                    "date": "7 jul 2025"
+                },
+                {
+                    "value": 14947000,
+                    "date": "8 jul 2025"
+                },
+                {
+                    "value": 14931000,
+                    "date": "9 jul 2025"
+                },
+                {
+                    "value": 14900000,
+                    "date": "10 jul 2025"
+                },
+                {
+                    "value": 14847000,
+                    "date": "11 jul 2025"
+                },
+                {
+                    "value": 14826000,
+                    "date": "12 jul 2025"
+                },
+                {
+                    "value": 14770000,
+                    "date": "13 jul 2025"
+                },
+                {
+                    "value": 14724000,
+                    "date": "14 jul 2025"
+                },
+                {
+                    "value": 14699000,
+                    "date": "15 jul 2025"
+                },
+                {
+                    "value": 14660000,
+                    "date": "16 jul 2025"
+                },
+                {
+                    "value": 14649000,
+                    "date": "17 jul 2025"
+                },
+                {
+                    "value": 14619000,
+                    "date": "18 jul 2025"
+                },
+                {
+                    "value": 14577000,
+                    "date": "19 jul 2025"
+                },
+                {
+                    "value": 14517000,
+                    "date": "20 jul 2025"
+                },
+                {
+                    "value": 14490000,
+                    "date": "21 jul 2025"
+                },
+                {
+                    "value": 14425000,
+                    "date": "22 jul 2025"
+                },
+                {
+                    "value": 14380000,
+                    "date": "23 jul 2025"
+                },
+                {
+                    "value": 14322000,
+                    "date": "24 jul 2025"
+                },
+                {
+                    "value": 14262000,
+                    "date": "25 jul 2025"
+                },
+                {
+                    "value": 14200000,
+                    "date": "26 jul 2025"
+                },
+                {
+                    "value": 14143000,
+                    "date": "27 jul 2025"
+                },
+                {
+                    "value": 14058000,
+                    "date": "28 jul 2025"
+                },
+                {
+                    "value": 13973000,
+                    "date": "29 jul 2025"
+                },
+                {
+                    "value": 13915000,
+                    "date": "30 jul 2025"
+                },
+                {
+                    "value": 13876000,
+                    "date": "31 jul 2025"
+                },
+                {
+                    "value": 13804000,
+                    "date": "1 ago 2025"
+                },
+                {
+                    "value": 13746000,
+                    "date": "2 ago 2025"
+                },
+                {
+                    "value": 13679000,
+                    "date": "3 ago 2025"
+                },
+                {
+                    "value": 13611000,
+                    "date": "4 ago 2025"
+                },
+                {
+                    "value": 13536000,
+                    "date": "5 ago 2025"
+                },
+                {
+                    "value": 13445000,
+                    "date": "6 ago 2025"
+                },
+                {
+                    "value": 13359000,
+                    "date": "7 ago 2025"
+                },
+                {
+                    "value": 13279000,
+                    "date": "8 ago 2025"
+                },
+                {
+                    "value": 13174000,
+                    "date": "9 ago 2025"
+                },
+                {
+                    "value": 13063000,
+                    "date": "10 ago 2025"
+                },
+                {
+                    "value": 12975000,
+                    "date": "11 ago 2025"
+                },
+                {
+                    "value": 12900000,
+                    "date": "12 ago 2025"
+                },
+                {
+                    "value": 12801000,
+                    "date": "13 ago 2025"
+                },
+                {
+                    "value": 12710000,
+                    "date": "14 ago 2025"
+                },
+                {
+                    "value": 12606000,
+                    "date": "15 ago 2025"
+                },
+                {
+                    "value": 12499000,
+                    "date": "16 ago 2025"
+                },
+                {
+                    "value": 12444000,
+                    "date": "17 ago 2025"
+                },
+                {
+                    "value": 12365000,
+                    "date": "18 ago 2025"
+                },
+                {
+                    "value": 12296000,
+                    "date": "19 ago 2025"
+                },
+                {
+                    "value": 12245000,
+                    "date": "20 ago 2025"
+                },
+                {
+                    "value": 12184000,
+                    "date": "21 ago 2025"
+                },
+                {
+                    "value": 12089000,
+                    "date": "22 ago 2025"
+                },
+                {
+                    "value": 12020000,
+                    "date": "23 ago 2025"
+                },
+                {
+                    "value": 11958000,
+                    "date": "24 ago 2025"
+                },
+                {
+                    "value": 11931000,
+                    "date": "25 ago 2025"
+                },
+                {
+                    "value": 11908000,
+                    "date": "26 ago 2025"
+                },
+                {
+                    "value": 11924000,
+                    "date": "27 ago 2025"
+                },
+                {
+                    "value": 11924000,
+                    "date": "28 ago 2025"
+                },
+                {
+                    "value": 11931000,
+                    "date": "29 ago 2025"
+                },
+                {
+                    "value": 11910000,
+                    "date": "30 ago 2025"
+                },
+                {
+                    "value": 11885000,
+                    "date": "31 ago 2025"
+                },
+                {
+                    "value": 11837000,
+                    "date": "1 sept 2025"
+                },
+                {
+                    "value": 11834000,
+                    "date": "2 sept 2025"
+                },
+                {
+                    "value": 11818000,
+                    "date": "3 sept 2025"
+                },
+                {
+                    "value": 11797000,
+                    "date": "4 sept 2025"
+                },
+                {
+                    "value": 11762000,
+                    "date": "5 sept 2025"
+                },
+                {
+                    "value": 11729000,
+                    "date": "6 sept 2025"
+                },
+                {
+                    "value": 11699000,
+                    "date": "7 sept 2025"
+                },
+                {
+                    "value": 11671000,
+                    "date": "8 sept 2025"
+                },
+                {
+                    "value": 11643000,
+                    "date": "9 sept 2025"
+                },
+                {
+                    "value": 11587000,
+                    "date": "10 sept 2025"
+                },
+                {
+                    "value": 11525000,
+                    "date": "11 sept 2025"
+                },
+                {
+                    "value": 11448000,
+                    "date": "12 sept 2025"
+                },
+                {
+                    "value": 11389000,
+                    "date": "13 sept 2025"
+                },
+                {
+                    "value": 11347000,
+                    "date": "14 sept 2025"
+                },
+                {
+                    "value": 11315000,
+                    "date": "15 sept 2025"
+                },
+                {
+                    "value": 11325000,
+                    "date": "16 sept 2025"
+                },
+                {
+                    "value": 11324000,
+                    "date": "17 sept 2025"
+                },
+                {
+                    "value": 11315000,
+                    "date": "18 sept 2025"
+                },
+                {
+                    "value": 11275000,
+                    "date": "19 sept 2025"
+                }
+            ],
+            "max": {
+                "value": 16045000,
+                "date": "27 may 2025"
+            },
+            "min": {
+                "value": 9237000,
+                "date": "9 nov 2024"
+            }
+        },
+        "next_match": {
+            "2205": {
+                "id": 2205,
+                "id_team": 56,
+                "id_match": 30661,
+                "id_gameweek": 3292,
+                "id_home": 59,
+                "id_away": 56,
+                "date": {
+                    "ts": 1758367800,
+                    "text": "sáb 13:30",
+                    "format": "EEE H:mm",
+                    "splitted": {
+                        "date": "sáb",
+                        "time": "13:30",
+                        "format": "EEE"
+                    }
+                },
+                "status": "fixture",
+                "confirmed": 0,
+                "minute": null,
+                "home": "Liverpool",
+                "away": "Everton",
+                "place": "Fuera",
+                "homeLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/59.png?version=20250919",
+                "awayLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/56.png?version=20250919"
+            }
+        },
+        "starter": false,
+        "home": {
+            "2205": {
+                "id": 2205,
+                "points": 16,
+                "avg": 8
+            }
+        },
+        "away": {
+            "2205": {
+                "id": 2205,
+                "points": 6,
+                "avg": 3
+            }
+        },
+        "owners": [],
+        "ads": {
+            "sky_left": "<ins data-ad-type='roba1' data-ad-device='md' data-ad-sizes='[[300,250],[300,300],[300,600]]' data-ad-lazy='false' data-ad-keys='{}' data-name='roba1'></ins>",
+            "sky_right": "<ins data-ad-type='roba2' data-ad-device='md' data-ad-sizes='[[300,250],[300,300],[300,600]]' data-ad-lazy='false' data-ad-keys='{}' data-name='roba2'></ins>",
+            "irr": "<ins data-ad-type='roba' data-ad-device='xs' data-ad-sizes='[[300,250],[300,300],[300,600],[320,100],[320,50]]' data-ad-lazy='false' data-ad-keys='{}' data-name='roba'></ins>",
+            "bottom": "<ins data-ad-type='mega' data-ad-device='xs' data-ad-sizes='[[320,50],[320,100]]' data-ad-lazy='false' data-ad-keys='{}'></ins>",
+            "roba": "<ins data-ad-type='roba1' data-ad-device='xs' data-ad-sizes='[\"fluid\",[300,300],[300,250],[300,600]]' data-ad-keys='{}' data-ad-lazy='false' data-event-scroll-xs='' data-name='roba1'><ins>",
+            "market_1": "<ins data-ad-type='roba1' data-ad-device='xs' data-ad-sizes='[\"fluid\",[300,300],[300,250],[300,600]]' data-ad-keys='{}' data-ad-lazy='false' data-event-scroll-xs='' data-name='roba1'><ins>",
+            "market_2": "<ins data-ad-type='roba2' data-ad-device='xs' data-ad-sizes='[\"fluid\",[300,300],[300,250],[300,600]]' data-ad-keys='{}' data-ad-lazy='false' data-event-scroll-xs='' data-name='roba2'><ins>",
+            "market_3": "<ins data-ad-type='roba3' data-ad-device='xs' data-ad-sizes='[\"fluid\",[300,300],[300,250],[300,600]]' data-ad-keys='{}' data-ad-lazy='false' data-event-scroll-xs='' data-name='roba3'><ins>",
+            "market_4": "<ins data-ad-type='roba4' data-ad-device='xs' data-ad-sizes='[\"fluid\",[300,300],[300,250],[300,600]]' data-ad-keys='{}' data-ad-lazy='false' data-event-scroll-xs='' data-name='roba4'><ins>",
+            "market_5": "<ins data-ad-type='roba5' data-ad-device='xs' data-ad-sizes='[\"fluid\",[300,300],[300,250],[300,600]]' data-ad-keys='{}' data-ad-lazy='false' data-event-scroll-xs='' data-name='roba5'><ins>"
+        },
+        "isAjax": true
+    }
+}

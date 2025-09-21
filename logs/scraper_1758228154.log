@@ -1,0 +1,22 @@
+2025-09-19 00:42:34,010 - __main__ - INFO - ClientSession inicializada.
+2025-09-19 00:42:36,545 - __main__ - INFO - Saved 50 players from offset 100 to players_data_offset/players_100.json
+2025-09-19 00:42:36,883 - __main__ - INFO - Saved 50 players from offset 300 to players_data_offset/players_300.json
+2025-09-19 00:42:36,884 - __main__ - INFO - Saved 50 players from offset 450 to players_data_offset/players_450.json
+2025-09-19 00:42:36,884 - __main__ - INFO - Saved 50 players from offset 150 to players_data_offset/players_150.json
+2025-09-19 00:42:36,884 - __main__ - INFO - Saved 50 players from offset 0 to players_data_offset/players_0.json
+2025-09-19 00:42:36,884 - __main__ - INFO - Saved 50 players from offset 50 to players_data_offset/players_50.json
+2025-09-19 00:42:37,188 - __main__ - INFO - Saved 50 players from offset 200 to players_data_offset/players_200.json
+2025-09-19 00:42:37,189 - __main__ - INFO - Saved 50 players from offset 400 to players_data_offset/players_400.json
+2025-09-19 00:42:37,189 - __main__ - INFO - Saved 50 players from offset 250 to players_data_offset/players_250.json
+2025-09-19 00:42:37,189 - __main__ - INFO - Saved 50 players from offset 350 to players_data_offset/players_350.json
+2025-09-19 00:42:38,992 - __main__ - INFO - No more players found at offset 800. Stopping.
+2025-09-19 00:42:38,993 - __main__ - INFO - No more players found at offset 850. Stopping.
+2025-09-19 00:42:39,013 - __main__ - INFO - No more players found at offset 750. Stopping.
+2025-09-19 00:42:39,016 - __main__ - INFO - No more players found at offset 600. Stopping.
+2025-09-19 00:42:39,025 - __main__ - INFO - No more players found at offset 550. Stopping.
+2025-09-19 00:42:39,081 - __main__ - INFO - No more players found at offset 900. Stopping.
+2025-09-19 00:42:39,082 - __main__ - INFO - Saved 12 players from offset 500 to players_data_offset/players_500.json
+2025-09-19 00:42:39,121 - __main__ - INFO - No more players found at offset 650. Stopping.
+2025-09-19 00:42:39,189 - __main__ - INFO - No more players found at offset 950. Stopping.
+2025-09-19 00:42:39,199 - __main__ - INFO - No more players found at offset 700. Stopping.
+2025-09-19 00:42:39,203 - __main__ - INFO - ClientSession cerrada.

@@ -1,0 +1,251 @@
+{
+    "status": "ok",
+    "data": {
+        "player": {
+            "id": 65687,
+            "name": " Bradley Burrowes",
+            "position": 3,
+            "points": 2,
+            "avg": 2,
+            "status": null,
+            "id_competition": 3,
+            "injury": [],
+            "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/65687.png?version=20250905175031",
+            "isFavorite": 0,
+            "value": 160000,
+            "previousValue": 160000,
+            "videoFrame": null,
+            "team": {
+                "id": 402,
+                "name": "Aston Villa",
+                "logoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/402.png?version=20250919"
+            },
+            "owner": {
+                "id": null,
+                "id_community": null,
+                "name": null,
+                "avatar": {
+                    "color": 0,
+                    "initials": "?",
+                    "pic": "https://cdn-mister.mundodeportivo.com/file/cdn-mister/app-icon.png"
+                }
+            },
+            "transfer": {
+                "date": false,
+                "origin": null,
+                "price": null
+            },
+            "clause": {
+                "floor": 666666.6666666666,
+                "multiplier": 1.5,
+                "default": 0,
+                "shield": 0,
+                "tier": 1,
+                "shield2WeeksSku": "shield_t1_2w",
+                "shield1MonthSku": "shield_t1_1m",
+                "value": 1000000,
+                "percentage": 50
+            },
+            "market": {
+                "id": null,
+                "isPublic": null,
+                "price": 160000,
+                "loanable": null
+            },
+            "bid": {
+                "isActive": 0,
+                "amount": null,
+                "input": null,
+                "barter": [],
+                "type": null,
+                "days": null
+            },
+            "loan": [],
+            "bio": {
+                "age": 17,
+                "country": {
+                    "flag": "🇪🇳",
+                    "country": "EN"
+                },
+                "height": null,
+                "weight": null
+            },
+            "clausesRanking": null
+        },
+        "id": 65687,
+        "player_extra": {
+            "matches": 1,
+            "goals": 0,
+            "cards": 0
+        },
+        "points": [],
+        "points_history": [
+            {
+                "season": "25/26",
+                "points": 2,
+                "avg": 2,
+                "id_team": 402,
+                "last_gameweek": 3,
+                "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/402.png?version=20250919"
+            }
+        ],
+        "values": [
+            {
+                "time": "Un día",
+                "value": 160000,
+                "change": 0,
+                "sign": 0
+            },
+            {
+                "time": "Una semana",
+                "value": 168000,
+                "change": -8000,
+                "sign": -8
+            }
+        ],
+        "values_chart": {
+            "points": [
+                {
+                    "value": 160000,
+                    "date": "1 sept 2025"
+                },
+                {
+                    "value": 160000,
+                    "date": "2 sept 2025"
+                },
+                {
+                    "value": 160000,
+                    "date": "3 sept 2025"
+                },
+                {
+                    "value": 201000,
+                    "date": "4 sept 2025"
+                },
+                {
+                    "value": 192000,
+                    "date": "5 sept 2025"
+                },
+                {
+                    "value": 160000,
+                    "date": "6 sept 2025"
+                },
+                {
+                    "value": 190000,
+                    "date": "7 sept 2025"
+                },
+                {
+                    "value": 183000,
+                    "date": "8 sept 2025"
+                },
+                {
+                    "value": 189000,
+                    "date": "9 sept 2025"
+                },
+                {
+                    "value": 160000,
+                    "date": "10 sept 2025"
+                },
+                {
+                    "value": 180000,
+                    "date": "11 sept 2025"
+                },
+                {
+                    "value": 168000,
+                    "date": "12 sept 2025"
+                },
+                {
+                    "value": 190000,
+                    "date": "13 sept 2025"
+                },
+                {
+                    "value": 167000,
+                    "date": "14 sept 2025"
+                },
+                {
+                    "value": 175000,
+                    "date": "15 sept 2025"
+                },
+                {
+                    "value": 160000,
+                    "date": "16 sept 2025"
+                },
+                {
+                    "value": 160000,
+                    "date": "17 sept 2025"
+                },
+                {
+                    "value": 160000,
+                    "date": "18 sept 2025"
+                },
+                {
+                    "value": 160000,
+                    "date": "19 sept 2025"
+                }
+            ],
+            "max": {
+                "value": 201000,
+                "date": "4 sept 2025"
+            },
+            "min": {
+                "value": 160000,
+                "date": "1 sept 2025"
+            }
+        },
+        "next_match": {
+            "65687": {
+                "id": 65687,
+                "id_team": 402,
+                "id_match": 30663,
+                "id_gameweek": 3292,
+                "id_home": 65,
+                "id_away": 402,
+                "date": {
+                    "ts": 1758459600,
+                    "text": "dom 15:00",
+                    "format": "EEE H:mm",
+                    "splitted": {
+                        "date": "dom",
+                        "time": "15:00",
+                        "format": "EEE"
+                    }
+                },
+                "status": "fixture",
+                "confirmed": null,
+                "minute": null,
+                "home": "Sunderland",
+                "away": "Aston Villa",
+                "place": "Fuera",
+                "homeLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/65.png?version=20250919",
+                "awayLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/402.png?version=20250919"
+            }
+        },
+        "starter": false,
+        "home": {
+            "65687": {
+                "id": 65687,
+                "points": 2,
+                "avg": 2
+            }
+        },
+        "away": {
+            "65687": {
+                "points": 0,
+                "avg": 0
+            }
+        },
+        "owners": [],
+        "ads": {
+            "sky_left": "<ins data-ad-type='roba1' data-ad-device='md' data-ad-sizes='[[300,250],[300,300],[300,600]]' data-ad-lazy='false' data-ad-keys='{}' data-name='roba1'></ins>",
+            "sky_right": "<ins data-ad-type='roba2' data-ad-device='md' data-ad-sizes='[[300,250],[300,300],[300,600]]' data-ad-lazy='false' data-ad-keys='{}' data-name='roba2'></ins>",
+            "irr": "<ins data-ad-type='roba' data-ad-device='xs' data-ad-sizes='[[300,250],[300,300],[300,600],[320,100],[320,50]]' data-ad-lazy='false' data-ad-keys='{}' data-name='roba'></ins>",
+            "bottom": "<ins data-ad-type='mega' data-ad-device='xs' data-ad-sizes='[[320,50],[320,100]]' data-ad-lazy='false' data-ad-keys='{}'></ins>",
+            "roba": "<ins data-ad-type='roba1' data-ad-device='xs' data-ad-sizes='[\"fluid\",[300,300],[300,250],[300,600]]' data-ad-keys='{}' data-ad-lazy='false' data-event-scroll-xs='' data-name='roba1'><ins>",
+            "market_1": "<ins data-ad-type='roba1' data-ad-device='xs' data-ad-sizes='[\"fluid\",[300,300],[300,250],[300,600]]' data-ad-keys='{}' data-ad-lazy='false' data-event-scroll-xs='' data-name='roba1'><ins>",
+            "market_2": "<ins data-ad-type='roba2' data-ad-device='xs' data-ad-sizes='[\"fluid\",[300,300],[300,250],[300,600]]' data-ad-keys='{}' data-ad-lazy='false' data-event-scroll-xs='' data-name='roba2'><ins>",
+            "market_3": "<ins data-ad-type='roba3' data-ad-device='xs' data-ad-sizes='[\"fluid\",[300,300],[300,250],[300,600]]' data-ad-keys='{}' data-ad-lazy='false' data-event-scroll-xs='' data-name='roba3'><ins>",
+            "market_4": "<ins data-ad-type='roba4' data-ad-device='xs' data-ad-sizes='[\"fluid\",[300,300],[300,250],[300,600]]' data-ad-keys='{}' data-ad-lazy='false' data-event-scroll-xs='' data-name='roba4'><ins>",
+            "market_5": "<ins data-ad-type='roba5' data-ad-device='xs' data-ad-sizes='[\"fluid\",[300,300],[300,250],[300,600]]' data-ad-keys='{}' data-ad-lazy='false' data-event-scroll-xs='' data-name='roba5'><ins>"
+        },
+        "isAjax": true
+    }
+}
